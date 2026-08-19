@@ -34,24 +34,23 @@ export function WorkIndex({ projects }: { projects: Project[] }) {
       {/* desktop-only hover preview */}
       <div
         aria-hidden
-        className="pointer-events-none absolute top-0 left-full hidden h-full w-64 pl-10 xl:block"
+        className="pointer-events-none fixed top-1/3 right-10 hidden w-56 xl:block"
       >
-        <div className="sticky top-32">
-          {projects.map((project) => (
-            <img
-              key={project.slug}
-              src={project.preview}
-              alt=""
-              width={1024}
-              height={768}
-              loading="lazy"
-              className={`absolute top-0 left-10 w-56 border transition-opacity duration-300 ${
-                active?.slug === project.slug ? "opacity-100" : "opacity-0"
-              }`}
-            />
-          ))}
-        </div>
+        {projects.map((project) => (
+          <img
+            key={project.slug}
+            src={project.preview}
+            alt=""
+            width={1024}
+            height={768}
+            loading="lazy"
+            className={`absolute top-0 right-0 w-56 border transition-opacity duration-300 ${
+              active?.slug === project.slug ? "opacity-100" : "opacity-0"
+            }`}
+          />
+        ))}
       </div>
     </div>
   );
 }
+
