@@ -1,24 +1,56 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { nav, site } from "@/content/site";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "sathmi liyanage — computer science @ stanford" },
+      {
+        name: "description",
+        content:
+          "Sathmi Liyanage — computer science at Stanford. Researcher, engineer, and occasional writer.",
+      },
+      { property: "og:title", content: "sathmi liyanage" },
+      {
+        property: "og:description",
+        content: "computer science @ stanford. researcher, engineer, and occasional writer.",
+      },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <main className="flex min-h-screen items-center px-6">
+      <div className="mx-auto w-full max-w-3xl">
+        <h1 className="text-2xl lowercase">{site.name}</h1>
+        <p className="measure mt-3 text-muted-foreground">{site.identity}</p>
+        <nav aria-label="primary" className="mt-16">
+          <ul className="flex flex-wrap items-baseline gap-x-4 gap-y-2 lowercase">
+            {nav.map((item, i) => (
+              <li key={item.to} className="flex items-baseline gap-4">
+                <Link to={item.to} className="link">
+                  {item.label}
+                </Link>
+                {i < nav.length - 1 ? (
+                  <span aria-hidden className="text-faint">
+                    ·
+                  </span>
+                ) : null}
+              </li>
+            ))}
+            <li className="flex items-baseline gap-4">
+              <span aria-hidden className="text-faint">
+                ·
+              </span>
+              <a className="link" href={site.resumeUrl} target="_blank" rel="noreferrer">
+                résumé ↗
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </main>
   );
 }
