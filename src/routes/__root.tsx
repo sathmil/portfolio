@@ -89,6 +89,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "computer science @ stanford. researcher, engineer, and occasional writer.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "https://sathmi.vercel.app/headshot.png" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

@@ -1,6 +1,7 @@
 import { CaseStudyHeader, Chapter } from "@/components/CaseStudy";
 import { DiagramFrame, Flow } from "@/components/Diagram";
-import figure from "@/assets/somnivore-preview.jpg";
+import remAccuracyFigure from "@/assets/somnivore-rem-accuracy.svg";
+import overallAccuracyFigure from "@/assets/somnivore-overall-accuracy.svg";
 
 export function Somnivore() {
   return (
@@ -8,7 +9,10 @@ export function Somnivore() {
       <CaseStudyHeader
         title="when a sleep-scoring classifier fails silently"
         subtitle="validating automated REM detection under pharmacological challenge."
-        meta="python · edf+ · mixed-effects models — 2025 — 2026 · in progress"
+        meta="python · edf+ · mixed-effects models — 2026 · in progress"
+        links={[
+          { label: "validation code", href: "https://github.com/sathmil/somnivore-validation" },
+        ]}
       />
 
       <Chapter index="01" title="why">
@@ -63,28 +67,26 @@ export function Somnivore() {
       </Chapter>
 
       <Chapter index="04" title="failure">
-        <p>
-          From saline through 4 ng, the classifier looked reliable. At 5 ng it did not.
-        </p>
+        <p>From saline through 4 ng, the classifier looked reliable. At 5 ng it did not.</p>
       </Chapter>
 
       <p className="my-16 text-center font-serif text-4xl sm:text-5xl">
         77.9% <span className="text-faint">→</span> 45.7%
       </p>
-      <p className="meta measure mx-auto mb-16 text-center lowercase">
-        REM detection, 4 ng → 5 ng
-      </p>
+      <p className="meta measure mx-auto mb-16 text-center lowercase">REM detection, 4 ng → 5 ng</p>
 
       <figure className="my-12">
         <img
-          src={figure}
-          alt="Line plot showing classifier accuracy stable across low doses and dropping sharply at the highest dose"
-          width={1024}
-          height={768}
+          src={remAccuracyFigure}
+          alt="Dumbbell chart of REM detection accuracy before and after injection by dose: saline through 4ng show a small 1-2 point decline, 5ng shows a 32-point collapse from 77.9% to 45.7%"
+          width={970}
+          height={620}
           loading="lazy"
           className="w-full border"
         />
-        <figcaption className="meta mt-3 lowercase">accuracy across the dose series</figcaption>
+        <figcaption className="meta mt-3 lowercase">
+          REM accuracy, pre- vs. post-injection, by dose
+        </figcaption>
       </figure>
 
       <Chapter index="05" title="diagnosis">
@@ -100,6 +102,20 @@ export function Somnivore() {
           not support.
         </p>
       </Chapter>
+
+      <figure className="my-12">
+        <img
+          src={overallAccuracyFigure}
+          alt="Bar chart of overall auto-scorer accuracy by dose, ranging narrowly from 92.0% to 95.6% with no dose standing out — the REM-specific collapse at 5ng is invisible in this metric"
+          width={700}
+          height={480}
+          loading="lazy"
+          className="w-full border"
+        />
+        <figcaption className="meta mt-3 lowercase">
+          overall accuracy by dose — flat, and hiding the failure above
+        </figcaption>
+      </figure>
 
       <Chapter index="06" title="implications">
         <p>

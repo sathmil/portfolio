@@ -1,0 +1,45 @@
+<svg viewBox="0 0 720 460" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Data model diagram: brand contains products, each product contains independently scored variants. Variants receive structured ratings and ingredient analysis, and can be organized into shareable ranked lists.">
+  <title>Stackd — product data model</title>
+  <rect x="0" y="0" width="720" height="460" fill="#faf9f5"/>
+
+  <defs>
+    <marker id="sd-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#4a4437"/>
+    </marker>
+  </defs>
+
+  <g font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" fill="#2b2620">
+    <!-- brand -->
+    <rect x="290" y="20" width="140" height="34" fill="none" stroke="#c9c3b4"/>
+    <text x="360" y="42" text-anchor="middle">brand</text>
+    <line x1="360" y1="54" x2="360" y2="84" stroke="#8a8371" marker-end="url(#sd-arrow)"/>
+
+    <!-- product -->
+    <rect x="290" y="86" width="140" height="34" fill="none" stroke="#c9c3b4"/>
+    <text x="360" y="108" text-anchor="middle">product</text>
+    <line x1="360" y1="120" x2="360" y2="150" stroke="#8a8371" marker-end="url(#sd-arrow)"/>
+
+    <!-- variant -->
+    <rect x="280" y="152" width="160" height="34" fill="none" stroke="#3a352c"/>
+    <text x="360" y="174" text-anchor="middle">variant</text>
+
+    <!-- split -->
+    <line x1="360" y1="186" x2="180" y2="218" stroke="#8a8371"/>
+    <line x1="360" y1="186" x2="540" y2="218" stroke="#8a8371"/>
+
+    <!-- rating -->
+    <rect x="90" y="220" width="180" height="34" fill="none" stroke="#c9c3b4"/>
+    <text x="180" y="242" text-anchor="middle">rating</text>
+
+    <!-- ingredient analysis -->
+    <rect x="450" y="220" width="180" height="34" fill="none" stroke="#c9c3b4"/>
+    <text x="540" y="242" text-anchor="middle">ingredient analysis</text>
+
+    <line x1="180" y1="254" x2="180" y2="284" stroke="#8a8371" marker-end="url(#sd-arrow)"/>
+
+    <!-- list -->
+    <rect x="90" y="286" width="180" height="34" fill="none" stroke="#c9c3b4"/>
+    <text x="180" y="308" text-anchor="middle">shareable list</text>
+  </g>
+</svg>

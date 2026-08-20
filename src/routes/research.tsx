@@ -14,7 +14,8 @@ export const Route = createFileRoute("/research")({
       { property: "og:title", content: "research — sathmi liyanage" },
       {
         property: "og:description",
-        content: "Current and previous research, from sleep classifiers to craniofacial morphology.",
+        content:
+          "Current and previous research, from sleep classifiers to craniofacial morphology.",
       },
     ],
   }),
@@ -33,9 +34,15 @@ function Entry({ entry }: { entry: ResearchEntry }) {
       </div>
       {entry.link ? (
         <p className="mt-4 text-sm lowercase">
-          <Link to={entry.link.to} className="link">
-            {entry.link.label} →
-          </Link>
+          {entry.link.external ? (
+            <a className="link" href={entry.link.to} target="_blank" rel="noreferrer">
+              {entry.link.label} ↗
+            </a>
+          ) : (
+            <Link to={entry.link.to} className="link">
+              {entry.link.label} →
+            </Link>
+          )}
         </p>
       ) : null}
     </li>

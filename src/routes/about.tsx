@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Page, Section } from "@/components/Page";
 import { site } from "@/content/site";
-import headshotAsset from "@/assets/headshot.png.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -34,7 +33,7 @@ function AboutPage() {
     <Page title="about">
       <div className="sm:flex sm:items-start sm:gap-10">
         <img
-          src={headshotAsset.url}
+          src="/headshot.png"
           alt="Portrait of Sathmi Liyanage"
           width={800}
           height={800}
@@ -43,27 +42,26 @@ function AboutPage() {
         />
         <div className="measure space-y-5">
           <p>
-            I'm a computer science undergraduate at Stanford. Before that I spent several years
-            doing research that had nothing obvious to do with software — craniofacial morphology,
-            interviews with Indigenous communities in Sri Lanka, a stretch of computational
-            chemistry — and a good deal of writing.
+            I'm a computer science undergraduate at Stanford. Before software became the center of
+            what I was doing, I spent several years moving through very different kinds of research
+            — craniofacial morphology, cultural anthropology, computational chemistry — alongside a
+            lot of writing.
           </p>
           <p>
-            The path here wasn't planned. I liked measuring things, and I liked the stories people
-            told about the things being measured, and it took a while to notice that both are
-            questions about representation: what gets recorded, what gets left out, and how much
-            weight the record can carry.
+            That path wasn't especially planned. I was interested in people, in what gets measured
+            about them, and in what gets lost when complicated information is reduced to something
+            easier to represent. Those questions eventually pulled me toward computer science.
           </p>
           <p>
-            Now I mostly build and evaluate systems that help people find, understand, and judge
-            information — search infrastructure, retrieval, and the validation work that tells you
-            whether an automated system is still doing what you think it is. I'm especially
-            interested in the failures that don't announce themselves.
+            Now I spend most of my time building and evaluating systems for finding, organizing, and
+            interpreting information — from search infrastructure to automated sleep scoring. I'm
+            especially interested in systems that appear to work until you look closely at where and
+            how they fail.
           </p>
           <p>
-            I grew up between Sri Lanka and the United States and still do research and storytelling
-            work there. Outside of that: poetry, karate, and teaching — I'm a section leader for
-            CS106B, which has taught me more about explaining recursion than any class ever did.
+            Outside of code, I've spent years writing, doing research connected to Sri Lanka,
+            teaching, and working on WHO WE ARE. I also competed in karate for a decade and still
+            occasionally write poetry.
           </p>
         </div>
       </div>
@@ -72,15 +70,25 @@ function AboutPage() {
         <Section label="outside of code">
           <div className="measure space-y-5">
             <p>
-              I founded <span className="italic">WHO WE ARE</span> in high school — a storytelling
-              nonprofit focused on amplifying first-person narratives from historically
-              underrepresented communities. It has since published 50+ first-person narratives from
-              contributors in 7+ countries, in writing, video, and audio, and was covered in The
-              Sunday Times.
+              <span className="italic">WHO WE ARE</span> is a storytelling nonprofit I founded to
+              amplify first-person narratives from historically underrepresented communities. I
+              founded it while I was in high school; it has since published 50+ first-person
+              narratives from contributors in 7+ countries, across writing, audio, and video
+              storytelling, and was featured in The Sunday Times.
             </p>
             <p>
               It's the longest-running thing I've made, and the one that most shaped what I pay
               attention to now.
+            </p>
+            <p>
+              <a
+                className="link"
+                href="https://tellthemwhoweare.org/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                visit WHO WE ARE ↗
+              </a>
             </p>
           </div>
         </Section>

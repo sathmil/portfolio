@@ -6,7 +6,10 @@ export const Route = createFileRoute("/now")({
   head: () => ({
     meta: [
       { title: "now — sathmi liyanage" },
-      { name: "description", content: "What Sathmi Liyanage is teaching, researching, and building right now." },
+      {
+        name: "description",
+        content: "What Sathmi Liyanage is teaching, researching, and building right now.",
+      },
       { property: "og:title", content: "now — sathmi liyanage" },
       { property: "og:description", content: "A short snapshot of current work." },
     ],

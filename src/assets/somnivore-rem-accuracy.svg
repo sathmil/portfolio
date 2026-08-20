@@ -1,0 +1,92 @@
+<svg viewBox="0 0 970 620" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="REM detection accuracy before and after the 24-hour injection mark, by apamin dose. Saline through 4ng all show a small 1-2 point decline. 5ng shows a 32-point collapse, from 77.9% to 45.7%, roughly 20-45 times larger than any other dose.">
+  <title>REM Detection Accuracy Before vs. After Injection, by Dose</title>
+  <desc>Dumbbell chart, one row per dose (saline, 1ng, 2ng, 3ng, 4ng, 5ng), each showing REM accuracy pre-injection and post-injection as connected dots. Saline through 4ng show minimal change; 5ng shows a dramatic drop, highlighted in red.</desc>
+
+  <rect x="0" y="0" width="970" height="620" fill="#fcfcfb"/>
+
+  <text x="40" y="38" font-family="system-ui, -apple-system, sans-serif" font-size="21" font-weight="700" fill="#0b0b0b">REM detection accuracy collapses only at 5&#160;ng</text>
+  <text x="40" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="13" fill="#52514e">Auto-scorer accuracy on REM epochs, before &#8594; after the 24h apamin injection, by dose (mean across mice)</text>
+
+  <!-- gridlines + x axis -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#898781">
+    <!-- 0,20,40,60,80,100 -->
+    <line x1="250" y1="90" x2="250" y2="540" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="376" y1="90" x2="376" y2="540" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="502" y1="90" x2="502" y2="540" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="628" y1="90" x2="628" y2="540" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="754" y1="90" x2="754" y2="540" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="880" y1="90" x2="880" y2="540" stroke="#e1e0d9" stroke-width="1"/>
+    <text x="250" y="556" text-anchor="middle">0%</text>
+    <text x="376" y="556" text-anchor="middle">20%</text>
+    <text x="502" y="556" text-anchor="middle">40%</text>
+    <text x="628" y="556" text-anchor="middle">60%</text>
+    <text x="754" y="556" text-anchor="middle">80%</text>
+    <text x="880" y="556" text-anchor="middle">100%</text>
+  </g>
+  <line x1="250" y1="540" x2="880" y2="540" stroke="#c3c2b7" stroke-width="1.5"/>
+
+  <!-- rows: saline, 1ng, 2ng, 3ng, 4ng, 5ng -->
+  <!-- saline: pre 87.9 (803.8) post 87.2 (799.4) -->
+  <g font-family="system-ui, -apple-system, sans-serif">
+    <text x="235" y="115" text-anchor="end" font-size="14" font-weight="600" fill="#0b0b0b">Saline</text>
+    <text x="235" y="130" text-anchor="end" font-size="11" fill="#898781">n=6</text>
+    <line x1="799.4" y1="110" x2="803.8" y2="110" stroke="#c3c2b7" stroke-width="2"/>
+    <circle cx="803.8" cy="110" r="6" fill="#d1d0c9"/>
+    <circle cx="799.4" cy="110" r="6" fill="#52514e"/>
+    <text x="812" y="114" font-size="12" fill="#52514e">87.9% &#8594; 87.2%</text>
+
+    <!-- 1ng: pre 92.1 (830.2) post 91.4 (825.8) -->
+    <text x="235" y="190" text-anchor="end" font-size="14" font-weight="600" fill="#0b0b0b">1 ng</text>
+    <text x="235" y="205" text-anchor="end" font-size="11" fill="#898781">n=10</text>
+    <line x1="825.8" y1="185" x2="830.2" y2="185" stroke="#c3c2b7" stroke-width="2"/>
+    <circle cx="830.2" cy="185" r="6" fill="#d1d0c9"/>
+    <circle cx="825.8" cy="185" r="6" fill="#52514e"/>
+    <text x="812" y="167" font-size="12" fill="#52514e">92.1% &#8594; 91.4%</text>
+
+    <!-- 2ng: pre 88.4 (806.9) post 86.9 (797.5) -->
+    <text x="235" y="265" text-anchor="end" font-size="14" font-weight="600" fill="#0b0b0b">2 ng</text>
+    <text x="235" y="280" text-anchor="end" font-size="11" fill="#898781">n=11</text>
+    <line x1="797.5" y1="260" x2="806.9" y2="260" stroke="#c3c2b7" stroke-width="2"/>
+    <circle cx="806.9" cy="260" r="6" fill="#d1d0c9"/>
+    <circle cx="797.5" cy="260" r="6" fill="#52514e"/>
+    <text x="812" y="264" font-size="12" fill="#52514e">88.4% &#8594; 86.9%</text>
+
+    <!-- 3ng: pre 91.6 (827.1) post 90.5 (820.1) -->
+    <text x="235" y="340" text-anchor="end" font-size="14" font-weight="600" fill="#0b0b0b">3 ng</text>
+    <text x="235" y="355" text-anchor="end" font-size="11" fill="#898781">n=12</text>
+    <line x1="820.1" y1="335" x2="827.1" y2="335" stroke="#c3c2b7" stroke-width="2"/>
+    <circle cx="827.1" cy="335" r="6" fill="#d1d0c9"/>
+    <circle cx="820.1" cy="335" r="6" fill="#52514e"/>
+    <text x="812" y="317" font-size="12" fill="#52514e">91.6% &#8594; 90.5%</text>
+
+    <!-- 4ng: pre 90.9 (822.7) post 89.7 (815.1) -->
+    <text x="235" y="415" text-anchor="end" font-size="14" font-weight="600" fill="#0b0b0b">4 ng</text>
+    <text x="235" y="430" text-anchor="end" font-size="11" fill="#898781">n=6</text>
+    <line x1="815.1" y1="410" x2="822.7" y2="410" stroke="#c3c2b7" stroke-width="2"/>
+    <circle cx="822.7" cy="410" r="6" fill="#d1d0c9"/>
+    <circle cx="815.1" cy="410" r="6" fill="#52514e"/>
+    <text x="812" y="414" font-size="12" fill="#52514e">90.9% &#8594; 89.7%</text>
+
+    <!-- 5ng: pre 77.9 (740.8) post 45.7 (537.9), emphasized -->
+    <text x="235" y="490" text-anchor="end" font-size="15" font-weight="700" fill="#d03b3b">5 ng</text>
+    <text x="235" y="505" text-anchor="end" font-size="11" fill="#d03b3b">n=2</text>
+    <line x1="537.9" y1="485" x2="740.8" y2="485" stroke="#d03b3b" stroke-width="3"/>
+    <circle cx="740.8" cy="485" r="7" fill="#f3b0b0" stroke="#d03b3b" stroke-width="1.5"/>
+    <circle cx="537.9" cy="485" r="8" fill="#d03b3b"/>
+    <text x="481" y="470" text-anchor="middle" font-size="14" font-weight="700" fill="#d03b3b">77.9% &#8594; 45.7%</text>
+    <text x="481" y="510" text-anchor="middle" font-size="11" fill="#d03b3b">&#8722;32.2 points &#8212; 20&#8211;45&#215; the drop at any other dose</text>
+  </g>
+
+  <!-- legend -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#52514e">
+    <circle cx="260" cy="580" r="6" fill="#d1d0c9"/>
+    <text x="272" y="584">pre-injection</text>
+    <circle cx="400" cy="580" r="6" fill="#52514e"/>
+    <text x="412" y="584">post-injection</text>
+    <circle cx="560" cy="580" r="7" fill="#d03b3b"/>
+    <text x="574" y="584" fill="#d03b3b">5&#160;ng (highlighted)</text>
+  </g>
+
+  <text x="485" y="605" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#898781">Source: injections/summary.csv, 47 recordings from 12 mice across rounds 1, 2, 4, 5 (round_3 pending). Mice are reused across doses (crossover design).</text>
+</svg>

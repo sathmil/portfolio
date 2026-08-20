@@ -1,21 +1,25 @@
 import { CaseStudyHeader, Chapter } from "@/components/CaseStudy";
 import { DiagramFrame, Flow } from "@/components/Diagram";
-import preview from "@/assets/stackd-preview.jpg";
+import diagram from "@/assets/stackd-diagram.svg";
 
 export function Stackd() {
   return (
     <article>
       <CaseStudyHeader
         title="stackd"
-        subtitle="a structured rating system for health products, rather than another storefront."
-        meta="react · typescript · supabase — 2025 · experiment"
+        subtitle="a structured rating and discovery platform for health products."
+        meta="react · typescript · supabase · postgresql — 2026 · experiment"
+        links={[
+          { label: "visit site", href: "https://getstackd.app/" },
+          { label: "github", href: "https://github.com/sathmil/stackd" },
+        ]}
       />
 
       <Chapter index="01" title="why">
         <p>
           Ratings for supplements and health products are mostly attached to listings, which means
-          they are attached to whatever a seller decided constitutes a product. Two sizes of the same
-          formula accumulate separate reviews; a reformulation inherits the old ones.
+          they are attached to whatever a seller decided constitutes a product. Two sizes of the
+          same formula accumulate separate reviews; a reformulation inherits the old ones.
         </p>
         <p>
           Stackd was an attempt to model the thing being rated properly first, and to see what a
@@ -25,9 +29,9 @@ export function Stackd() {
 
       <Chapter index="02" title="system">
         <p>
-          A React and TypeScript front end on Vite, with Supabase providing Postgres, auth, row-level
-          security, and edge functions. The catalog holds 432 product variants across 24 brands,
-          with search, filtering, ratings and reviews, and ranked lists a user can share.
+          A React and TypeScript front end on Vite, with Supabase providing Postgres, auth,
+          row-level security, and edge functions. The catalog holds 432 product variants across 24
+          brands, with search, filtering, ratings and reviews, and ranked lists a user can share.
         </p>
       </Chapter>
 
@@ -76,14 +80,14 @@ export function Stackd() {
 
       <figure className="my-12">
         <img
-          src={preview}
-          alt="Catalog view listing health products with categories and ratings"
-          width={1024}
-          height={768}
+          src={diagram}
+          alt="Minimal data model diagram: brand, product, variant, rating, and shareable list"
+          width={720}
+          height={460}
           loading="lazy"
           className="w-full border"
         />
-        <figcaption className="meta mt-3 lowercase">catalog view</figcaption>
+        <figcaption className="meta mt-3 lowercase">product data model</figcaption>
       </figure>
 
       <Chapter index="06" title="reflections">
@@ -92,9 +96,7 @@ export function Stackd() {
           thing rated is a chemical formulation — and realizing that a trustworthy rating system
           needs a position on who is rating and why, which a schema alone can't supply.
         </p>
-        <p>
-          If I returned to it, I'd start with the trust model rather than the catalog.
-        </p>
+        <p>If I returned to it, I'd start with the trust model rather than the catalog.</p>
       </Chapter>
     </article>
   );

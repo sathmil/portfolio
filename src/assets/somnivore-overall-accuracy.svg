@@ -1,0 +1,56 @@
+<svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" role="img"
+     aria-label="Overall auto-scorer accuracy by dose, ranging narrowly from 92.0% to 95.6% with no dose standing out, including 5ng. The REM-specific collapse at 5ng is invisible in this overall metric.">
+  <title>Overall Accuracy by Dose — Flat Across the Board</title>
+  <desc>Bar chart, one hue (blue), showing overall auto-vs-corrected accuracy by dose. All six bars sit in a narrow 92-96% band; 5ng does not stand out here, unlike in the REM-specific view.</desc>
+
+  <rect x="0" y="0" width="700" height="480" fill="#fcfcfb"/>
+
+  <text x="40" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#0b0b0b">Overall accuracy alone hides the problem</text>
+  <text x="40" y="54" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#52514e">Same recordings as above, but scored across all epochs (Wake + NREM + REM), not REM alone</text>
+
+  <!-- gridlines -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#898781">
+    <line x1="80" y1="60" x2="80" y2="420" stroke="#c3c2b7" stroke-width="1.5"/>
+    <line x1="80" y1="420" x2="650" y2="420" stroke="#c3c2b7" stroke-width="1.5"/>
+    <line x1="80" y1="60" x2="650" y2="60" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="80" y1="132" x2="650" y2="132" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="80" y1="204" x2="650" y2="204" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="80" y1="276" x2="650" y2="276" stroke="#e1e0d9" stroke-width="1"/>
+    <line x1="80" y1="348" x2="650" y2="348" stroke="#e1e0d9" stroke-width="1"/>
+    <text x="70" y="424" text-anchor="end">0%</text>
+    <text x="70" y="352" text-anchor="end">20%</text>
+    <text x="70" y="280" text-anchor="end">40%</text>
+    <text x="70" y="208" text-anchor="end">60%</text>
+    <text x="70" y="136" text-anchor="end">80%</text>
+    <text x="70" y="64" text-anchor="end">100%</text>
+  </g>
+
+  <!-- bars: one hue (blue), sequential -->
+  <g>
+    <rect x="90" y="75.8" width="70" height="344.2" fill="#2a78d6" rx="3"/>
+    <text x="125" y="66" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">95.6%</text>
+    <text x="125" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">Saline</text>
+
+    <rect x="186" y="78.0" width="70" height="342.0" fill="#2a78d6" rx="3"/>
+    <text x="221" y="68" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">95.0%</text>
+    <text x="221" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">1 ng</text>
+
+    <rect x="282" y="88.8" width="70" height="331.2" fill="#2a78d6" rx="3"/>
+    <text x="317" y="79" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">92.0%</text>
+    <text x="317" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">2 ng</text>
+
+    <rect x="378" y="86.3" width="70" height="333.7" fill="#2a78d6" rx="3"/>
+    <text x="413" y="77" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">92.7%</text>
+    <text x="413" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">3 ng</text>
+
+    <rect x="474" y="80.2" width="70" height="339.8" fill="#2a78d6" rx="3"/>
+    <text x="509" y="71" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">94.4%</text>
+    <text x="509" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">4 ng</text>
+
+    <rect x="570" y="79.4" width="70" height="340.6" fill="#2a78d6" rx="3"/>
+    <text x="605" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">94.6%</text>
+    <text x="605" y="440" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#0b0b0b">5 ng</text>
+  </g>
+
+  <text x="365" y="463" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#52514e">5&#160;ng (94.6%) doesn't stand out here &#8212; REM is diluted by Wake/NREM, only visible per-stage.</text>
+</svg>

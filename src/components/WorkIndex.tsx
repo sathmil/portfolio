@@ -32,17 +32,14 @@ export function WorkIndex({ projects }: { projects: Project[] }) {
       </ul>
 
       {/* desktop-only hover preview */}
-      <div
-        aria-hidden
-        className="pointer-events-none fixed top-1/3 right-10 hidden w-56 xl:block"
-      >
+      <div aria-hidden className="pointer-events-none fixed top-1/3 right-10 hidden w-56 xl:block">
         {projects.map((project) => (
           <img
             key={project.slug}
             src={project.preview}
             alt=""
-            width={1024}
-            height={768}
+            width={project.previewWidth}
+            height={project.previewHeight}
             loading="lazy"
             className={`absolute top-0 right-0 w-56 border transition-opacity duration-300 ${
               active?.slug === project.slug ? "opacity-100" : "opacity-0"
@@ -53,4 +50,3 @@ export function WorkIndex({ projects }: { projects: Project[] }) {
     </div>
   );
 }
-

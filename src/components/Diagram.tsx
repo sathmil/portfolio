@@ -4,19 +4,11 @@ import type { ReactNode } from "react";
  * Minimal monochrome diagram primitives: thin lines, plain labels, no icons.
  * Wrap in <DiagramFrame> so it scrolls horizontally on narrow screens.
  */
-export function DiagramFrame({
-  caption,
-  children,
-}: {
-  caption?: string;
-  children: ReactNode;
-}) {
+export function DiagramFrame({ caption, children }: { caption?: string; children: ReactNode }) {
   return (
     <figure className="my-12">
       <div className="-mx-6 overflow-x-auto px-6">{children}</div>
-      {caption ? (
-        <figcaption className="meta mt-4 lowercase">{caption}</figcaption>
-      ) : null}
+      {caption ? <figcaption className="meta mt-4 lowercase">{caption}</figcaption> : null}
     </figure>
   );
 }

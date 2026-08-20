@@ -1,6 +1,5 @@
 import { CaseStudyHeader, Chapter } from "@/components/CaseStudy";
 import { DiagramFrame, Flow } from "@/components/Diagram";
-import preview from "@/assets/tried-and-told-preview.jpg";
 
 export function TriedAndTold() {
   return (
@@ -9,6 +8,7 @@ export function TriedAndTold() {
         title="tried & told"
         subtitle="finding useful first-person beauty reviews without reading fifty threads."
         meta="go · python · information retrieval — 2026 · in progress"
+        links={[{ label: "github", href: "https://github.com/sathmil/tried-told" }]}
       />
 
       <Chapter index="01" title="why">
@@ -49,11 +49,11 @@ export function TriedAndTold() {
           exactly rather than approximated by proximity heuristics.
         </p>
         <p>
-          Crawling is crash-resumable — frontier state and fetch progress are persisted, so a
-          killed process restarts where it stopped rather than refetching a site. Duplicate
-          detection runs in two layers: a Bloom filter to reject URLs and exact documents cheaply,
-          and SimHash to catch near-duplicates, which are common when the same review is syndicated
-          across affiliate sites.
+          Crawling is crash-resumable — frontier state and fetch progress are persisted, so a killed
+          process restarts where it stopped rather than refetching a site. Duplicate detection runs
+          in two layers: a Bloom filter to reject URLs and exact documents cheaply, and SimHash to
+          catch near-duplicates, which are common when the same review is syndicated across
+          affiliate sites.
         </p>
         <p>
           Ranking combines BM25 over the lexical index with approximate nearest-neighbor retrieval
@@ -89,18 +89,6 @@ export function TriedAndTold() {
           and ranking behavior.
         </p>
       </Chapter>
-
-      <figure className="my-12">
-        <img
-          src={preview}
-          alt="Search results page showing first-person review snippets with source and date"
-          width={1024}
-          height={768}
-          loading="lazy"
-          className="w-full border"
-        />
-        <figcaption className="meta mt-3 lowercase">results view</figcaption>
-      </figure>
 
       <Chapter index="06" title="reflections">
         <p>
