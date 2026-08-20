@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Page, Section } from "@/components/Page";
 import { site } from "@/content/site";
-import headshot from "@/assets/headshot-placeholder.jpg";
+import headshotAsset from "@/assets/headshot.png.asset.json";
 
 export const Route = createFileRoute("/about")({
   head: () => ({
@@ -34,10 +34,10 @@ function AboutPage() {
     <Page title="about">
       <div className="sm:flex sm:items-start sm:gap-10">
         <img
-          src={headshot}
+          src={headshotAsset.url}
           alt="Portrait of Sathmi Liyanage"
           width={800}
-          height={1000}
+          height={800}
           loading="lazy"
           className="mb-8 w-32 border object-cover sm:mb-0 sm:w-40 sm:shrink-0"
         />

@@ -1,7 +1,9 @@
+import resumeAsset from "@/assets/resume.pdf.asset.json";
+
 export const site = {
   name: "sathmi liyanage",
   identity: "computer science @ stanford. researcher, engineer, and occasional writer.",
-  resumeUrl: "/sathmi-liyanage-resume.pdf",
+  resumeUrl: resumeAsset.url,
   links: {
     github: "https://github.com/sathmiliyanage",
     linkedin: "https://www.linkedin.com/in/sathmiliyanage",
