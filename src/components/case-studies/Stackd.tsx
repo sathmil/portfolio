@@ -8,7 +8,7 @@ export function Stackd() {
       <CaseStudyHeader
         title="stackd"
         subtitle="a structured rating and discovery platform for health products."
-        meta="react · typescript · supabase · postgresql — 2026 · experiment"
+        meta="react · typescript · supabase · postgresql — 2026"
         links={[
           { label: "visit site", href: "https://getstackd.app/" },
           { label: "github", href: "https://github.com/sathmil/stackd" },

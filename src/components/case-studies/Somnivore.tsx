@@ -9,7 +9,7 @@ export function Somnivore() {
       <CaseStudyHeader
         title="when a sleep-scoring classifier fails silently"
         subtitle="validating automated REM detection under pharmacological challenge."
-        meta="python · edf+ · mixed-effects models — 2026 · in progress"
+        meta="python · edf+ · mixed-effects models — 2026"
         links={[
           { label: "validation code", href: "https://github.com/sathmil/somnivore-validation" },
         ]}

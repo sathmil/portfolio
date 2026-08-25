@@ -24,7 +24,7 @@ export function WorkIndex({ projects }: { projects: Project[] }) {
                 {project.description}
               </span>
               <span className="meta mt-3 block">
-                {project.stack.join(" · ")} — {project.year} · {project.status}
+                {project.stack.join(" · ")} — {project.year}
               </span>
             </Link>
           </li>

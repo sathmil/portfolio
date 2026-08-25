@@ -7,7 +7,7 @@ export function TriedAndTold() {
       <CaseStudyHeader
         title="tried & told"
         subtitle="finding useful first-person beauty reviews without reading fifty threads."
-        meta="go · python · information retrieval — 2026 · in progress"
+        meta="go · python · information retrieval — 2026"
         links={[{ label: "github", href: "https://github.com/sathmil/tried-told" }]}
       />
 
