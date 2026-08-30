@@ -48,6 +48,14 @@ function Index() {
                 résumé ↗
               </a>
             </li>
+            <li className="flex items-baseline gap-4">
+              <span aria-hidden className="text-faint">
+                ·
+              </span>
+              <a className="link" href={site.links.github} target="_blank" rel="noreferrer">
+                github ↗
+              </a>
+            </li>
           </ul>
         </nav>
       </div>
