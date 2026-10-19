@@ -1,4 +1,4 @@
-export type WritingCategory = "essays" | "technical" | "research" | "notes";
+export type WritingCategory = "essays" | "technical" | "research" | "notes" | "health & policy";
 
 export type Post = {
   slug: string;
@@ -223,5 +223,6 @@ export const categories: Array<"all" | WritingCategory> = [
   "essays",
   "technical",
   "research",
+  "health & policy",
   "notes",
 ];

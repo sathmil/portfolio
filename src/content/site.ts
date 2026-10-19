@@ -1,6 +1,6 @@
 export const site = {
   name: "sathmi liyanage",
-  identity: "computer science @ stanford. researcher, engineer, and occasional writer.",
+  identity: "computer science @ stanford. exploring the intersection of ai, medicine, and policy.",
   resumeUrl: "/resume.pdf",
   links: {
     github: "https://github.com/sathmil",

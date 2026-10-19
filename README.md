@@ -22,7 +22,7 @@ The homepage identity should be:
 
 sathmi liyanage
 
-computer science @ stanford. researcher, engineer, and occasional writer.
+computer science @ stanford. exploring the intersection of ai, medicine, and policy.
 
 Do not add a longer introduction to the homepage.
 
@@ -288,7 +288,7 @@ It should contain essentially:
 
 sathmi liyanage
 
-computer science @ stanford. researcher, engineer, and occasional writer.
+computer science @ stanford. exploring the intersection of ai, medicine, and policy.
 
 Then navigation:
 

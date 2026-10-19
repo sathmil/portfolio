@@ -10,7 +10,7 @@ export const Route = createFileRoute("/work/")({
       {
         name: "description",
         content:
-          "Professional engineering work and selected projects in search, applied AI, and computational research.",
+          "Professional engineering work and selected projects in search, applied AI, and biomedical research.",
       },
       { property: "og:title", content: "work — sathmi liyanage" },
       {

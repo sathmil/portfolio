@@ -8,12 +8,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Sathmi Liyanage — computer science at Stanford. Researcher, engineer, and occasional writer.",
+          "Sathmi Liyanage — computer science at Stanford. Exploring the intersection of AI, medicine, and policy.",
       },
       { property: "og:title", content: "sathmi liyanage" },
       {
         property: "og:description",
-        content: "computer science @ stanford. researcher, engineer, and occasional writer.",
+        content:
+          "computer science @ stanford. exploring the intersection of ai, medicine, and policy.",
       },
     ],
   }),

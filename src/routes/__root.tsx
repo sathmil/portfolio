@@ -80,13 +80,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "sathmi liyanage" },
       {
         name: "description",
-        content: "computer science @ stanford. researcher, engineer, and occasional writer.",
+        content:
+          "computer science @ stanford. exploring the intersection of ai, medicine, and policy.",
       },
       { name: "author", content: "Sathmi Liyanage" },
       { property: "og:title", content: "sathmi liyanage" },
       {
         property: "og:description",
-        content: "computer science @ stanford. researcher, engineer, and occasional writer.",
+        content:
+          "computer science @ stanford. exploring the intersection of ai, medicine, and policy.",
       },
       { property: "og:type", content: "website" },
       { property: "og:image", content: "https://sathmi.vercel.app/headshot.png" },

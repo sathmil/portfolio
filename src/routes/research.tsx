@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Page, Section } from "@/components/Page";
-import { currentResearch, previousResearch, type ResearchEntry } from "@/content/research";
+import { earlierResearch, researchAreas, type ResearchEntry } from "@/content/research";
 
 export const Route = createFileRoute("/research")({
   head: () => ({
@@ -9,13 +9,13 @@ export const Route = createFileRoute("/research")({
       {
         name: "description",
         content:
-          "Sleep and computational research at Stanford's Heller Laboratory, craniofacial morphology, cultural anthropology, and earlier computational chemistry.",
+          "Research in machine learning validation for biomedical data, environmental health and kidney disease, and human variation and representation in research.",
       },
       { property: "og:title", content: "research — sathmi liyanage" },
       {
         property: "og:description",
         content:
-          "Current and previous research, from sleep classifiers to craniofacial morphology.",
+          "Clinical AI/ML validation, environmental health, and representation in scientific datasets.",
       },
     ],
   }),
@@ -52,20 +52,28 @@ function Entry({ entry }: { entry: ResearchEntry }) {
 function ResearchPage() {
   return (
     <Page title="research">
-      <Section label="current">
+      {researchAreas.map((area) => (
+        <Section key={area.area} label={area.area}>
+          <ul>
+            {area.entries.map((entry) => (
+              <Entry key={entry.title} entry={entry} />
+            ))}
+          </ul>
+        </Section>
+      ))}
+      <details className="group mb-20">
+        <summary className="meta mb-8 cursor-pointer list-none lowercase">
+          <span className="link">earlier research</span>
+          <span aria-hidden className="ml-2 text-faint group-open:hidden">
+            +
+          </span>
+        </summary>
         <ul>
-          {currentResearch.map((entry) => (
+          {earlierResearch.map((entry) => (
             <Entry key={entry.title} entry={entry} />
           ))}
         </ul>
-      </Section>
-      <Section label="previous">
-        <ul>
-          {previousResearch.map((entry) => (
-            <Entry key={entry.title} entry={entry} />
-          ))}
-        </ul>
-      </Section>
+      </details>
     </Page>
   );
 }

@@ -9,12 +9,12 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Sathmi Liyanage: computer science at Stanford, by way of anthropology, biological research, and storytelling.",
+          "Sathmi Liyanage: computer science at Stanford, with interests in AI, medicine, and public policy.",
       },
       { property: "og:title", content: "about — sathmi liyanage" },
       {
         property: "og:description",
-        content: "From anthropology and storytelling toward engineering and information systems.",
+        content: "Computer science at the intersection of AI, medicine, and public policy.",
       },
     ],
   }),
@@ -42,26 +42,32 @@ function AboutPage() {
         />
         <div className="measure space-y-5">
           <p>
-            I'm a computer science undergraduate at Stanford. Before software became the center of
-            what I was doing, I spent several years moving through very different kinds of research
-            — craniofacial morphology, cultural anthropology, computational chemistry — alongside a
-            lot of writing.
+            I'm a computer science undergraduate at Stanford interested in the intersection of
+            artificial intelligence, medicine, and public policy.
           </p>
           <p>
-            That path wasn't especially planned. I was interested in people, in what gets measured
-            about them, and in what gets lost when complicated information is reduced to something
-            easier to represent. Those questions eventually pulled me toward computer science.
+            My path into technology began with questions about people. Through research in Sri
+            Lanka's Indigenous Vedda communities, computational biology, and clinical science, I
+            became interested in how information is collected, interpreted, and used to make
+            decisions — and whose experiences are overlooked in the process.
           </p>
           <p>
-            Now I spend most of my time building and evaluating systems for finding, organizing, and
-            interpreting information — from search infrastructure to automated sleep scoring. I'm
-            especially interested in systems that appear to work until you look closely at where and
-            how they fail.
+            That curiosity eventually led me to computer science. I've since worked on information
+            retrieval systems, AI-powered applications, and machine learning validation in
+            biomedical research. I'm especially interested in how AI can support clinical
+            decision-making, improve access to healthcare, and make complex information more useful
+            and trustworthy.
           </p>
           <p>
-            Outside of code, I've spent years writing, doing research connected to Sri Lanka,
-            teaching, and working on WHO WE ARE. I also competed in karate for a decade and still
-            occasionally write poetry.
+            I'm also interested in the policy questions that accompany these technologies: who
+            benefits from them, how we evaluate their reliability, and what it takes to make their
+            benefits accessible to underserved populations.
+          </p>
+          <p>
+            Outside of research and engineering, I teach computer science at Stanford, write, and
+            have spent years working on storytelling initiatives. I still believe that understanding
+            people's experiences is just as important as understanding the systems we build for
+            them.
           </p>
         </div>
       </div>
