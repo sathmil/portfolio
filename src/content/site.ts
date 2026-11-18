@@ -1,8 +1,8 @@
 export const site = {
   name: "sathmi liyanage",
-  identity: "computer science @ stanford. building and studying intelligent systems that people can trust.",
+  identity: "computer science @ stanford. building and breaking the systems people depend on.",
   intro:
-    "I'm interested in machine learning, information retrieval, and how computational tools shape decisions — particularly in healthcare. My work spans search infrastructure, clinical research, and evaluating automated systems when their failures have real consequences.",
+    "I’m interested in systems and security, especially empirical work on how attacks, abuse, and failures affect real people online. Before this, I did sleep research in a neuroscience lab and evaluated how automated systems hold up when their mistakes matter. Now I’m going deeper into the low-level side: how software actually runs, breaks, and can be made safer.",
   resumeUrl: "/resume.pdf",
   links: {
     github: "https://github.com/sathmil",

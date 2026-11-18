@@ -14,13 +14,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Sathmi Liyanage — computer science at Stanford. Building and studying intelligent systems that people can trust, from search infrastructure to clinical research.",
+          "Sathmi Liyanage — computer science at Stanford. Building and breaking the systems people depend on, with a focus on systems and security.",
       },
       { property: "og:title", content: "sathmi liyanage" },
       {
         property: "og:description",
         content:
-          "computer science @ stanford. building and studying intelligent systems that people can trust.",
+          "computer science @ stanford. building and breaking the systems people depend on.",
       },
     ],
   }),
@@ -92,8 +92,8 @@ function Index() {
           <div className="rise" style={{ ["--rise-delay" as string]: "150ms" }}>
             <p className="kicker">computer science @ stanford</p>
             <p className="display mt-6 text-4xl sm:text-6xl">
-              Building and studying intelligent systems{" "}
-              <span className="text-accent italic">people can trust.</span>
+              Building and breaking{" "}
+              <span className="text-accent italic">the systems people depend on.</span>
             </p>
             <p className="measure mt-8 text-lg text-muted-foreground">
               {site.intro}
