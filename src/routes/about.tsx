@@ -57,8 +57,7 @@ function AboutPage() {
           </p>
           <p>
             In computer science, I first explored that question through automated systems. I
-            investigated the reliability of automated sleep-scoring methods and evaluated how LLMs
-            compare with human judgment. Now I’m going deeper into how software actually runs,
+            investigated the reliability of automated sleep-scoring methods. Now I’m going deeper into how software actually runs,
             breaks, and can be made safer. I’m especially drawn to empirical security research that
             measures harms at scale and turns what it finds into better defenses.
           </p>

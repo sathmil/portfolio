@@ -23,6 +23,7 @@ export const now: Array<{ label: string; value: string }> = [
   },
   {
     label: "exploring",
-    value: "trustworthy clinical AI, algorithmic fairness, and human-centered decision support.",
+    value:
+      "systems security and empirical measurement of online harms: how attacks, abuse, and failures affect real people, and how to build better defenses.",
   },
 ];
