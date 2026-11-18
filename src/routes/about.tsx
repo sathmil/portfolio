@@ -9,12 +9,12 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Sathmi Liyanage: computer science at Stanford, with interests in AI, medicine, and public policy.",
+          "Sathmi Liyanage: computer science at Stanford, interested in machine learning, information retrieval, and trustworthy AI for healthcare.",
       },
       { property: "og:title", content: "about — sathmi liyanage" },
       {
         property: "og:description",
-        content: "Computer science at the intersection of AI, medicine, and public policy.",
+        content: "Computer science, trustworthy AI, and the people data fails to represent.",
       },
     ],
   }),
@@ -22,7 +22,8 @@ export const Route = createFileRoute("/about")({
 });
 
 const distinctions = [
-  "World Shotokan Karate-do Association Championship — Gold Medalist",
+  "World Shotokan Karate-do Association Championship — Gold Medalist, 2023",
+  "USA Open — Gold Medalist, 2022",
   "Scholastic Art & Writing Awards — 2× Silver Key",
   "Science Olympiad — State Champion",
   "First-author publication — International Journal of Morphology",
@@ -30,7 +31,7 @@ const distinctions = [
 
 function AboutPage() {
   return (
-    <Page title="about">
+    <Page title="about" deck="Computer science, trustworthy AI, and the people data fails to represent.">
       <div className="sm:flex sm:items-start sm:gap-10">
         <img
           src="/headshot.png"
@@ -38,36 +39,36 @@ function AboutPage() {
           width={800}
           height={800}
           loading="lazy"
-          className="mb-8 w-32 border object-cover sm:mb-0 sm:w-40 sm:shrink-0"
+          className="rise mb-8 w-40 border object-cover sm:mb-0 sm:w-60 sm:shrink-0"
         />
-        <div className="measure space-y-5">
+        <div className="measure space-y-5 text-lg">
           <p>
-            I'm a computer science undergraduate at Stanford interested in the intersection of
-            artificial intelligence, medicine, and public policy.
+            I'm a computer science undergraduate at Stanford interested in machine learning,
+            information retrieval, and the ways computational systems influence human decisions.
           </p>
           <p>
-            My path into technology began with questions about people. Through research in Sri
-            Lanka's Indigenous Vedda communities, computational biology, and clinical science, I
-            became interested in how information is collected, interpreted, and used to make
-            decisions — and whose experiences are overlooked in the process.
+            My path into computer science started outside of it. Before working on search engines
+            and automated classifiers, I studied craniofacial variation among Sri Lanka's Indigenous
+            Vedda community, conducted ethnographic interviews, and participated in biomedical
+            research. Those experiences left me with a question that still shapes my work: what
+            happens when the information we collect, represent, or analyze fails to capture the
+            people it is supposed to describe?
           </p>
           <p>
-            That curiosity eventually led me to computer science. I've since worked on information
-            retrieval systems, AI-powered applications, and machine learning validation in
-            biomedical research. I'm especially interested in how AI can support clinical
-            decision-making, improve access to healthcare, and make complex information more useful
-            and trustworthy.
+            Today, I work across software engineering and biomedical research. I've built search and
+            retrieval systems, investigated the reliability of automated sleep-scoring methods, and
+            contributed to research on occupational heat exposure and kidney health among
+            agricultural workers in Sri Lanka.
           </p>
           <p>
-            I'm also interested in the policy questions that accompany these technologies: who
-            benefits from them, how we evaluate their reliability, and what it takes to make their
-            benefits accessible to underserved populations.
+            I'm particularly interested in applying rigorous computational methods to meaningful
+            clinical questions, and in understanding how we can make AI systems more reliable,
+            interpretable, and equitable.
           </p>
           <p>
             Outside of research and engineering, I teach computer science at Stanford, write, and
-            have spent years working on storytelling initiatives. I still believe that understanding
-            people's experiences is just as important as understanding the systems we build for
-            them.
+            have spent several years building WHO WE ARE, a storytelling initiative centered on
+            underrepresented voices.
           </p>
         </div>
       </div>
@@ -100,14 +101,16 @@ function AboutPage() {
         </Section>
 
         <Section label="a few things i'm proud of">
-          <ul className="space-y-2 text-muted-foreground">
+          <ul className="grid gap-x-8 sm:grid-cols-2">
             {distinctions.map((item) => (
-              <li key={item}>{item}</li>
+              <li key={item} className="border-t py-4 text-muted-foreground">
+                {item}
+              </li>
             ))}
           </ul>
         </Section>
 
-        <p className="flex flex-wrap gap-5 lowercase">
+        <p className="flex flex-wrap gap-5 font-sans text-[0.72rem] font-bold tracking-[0.16em] text-accent uppercase">
           <a className="link" href={site.links.github} target="_blank" rel="noreferrer">
             github ↗
           </a>

@@ -3,6 +3,7 @@ export type ResearchEntry = {
   affiliation: string;
   body: string[];
   link?: { label: string; to: string; external?: boolean };
+  secondaryLink?: { label: string; to: string; external?: boolean };
 };
 
 export type ResearchArea = {
@@ -12,15 +13,18 @@ export type ResearchArea = {
 
 export const researchAreas: ResearchArea[] = [
   {
-    area: "machine learning in biomedical research",
+    area: "reliability of automated analysis",
     entries: [
       {
-        title: "validating automated sleep-stage classification",
-        affiliation: "Stanford Heller Laboratory · 2026",
+        title: "evaluating the reliability of automated sleep staging",
+        affiliation: "Research Assistant, Stanford Heller Laboratory · april — september 2026",
         body: [
-          "Evaluating the reliability of automated sleep-stage classification across experimental conditions. Developed a Python pipeline to validate more than 2 million sleep epochs, identifying model failures that aggregate performance metrics obscured.",
+          "Built a Python pipeline to validate Somnivore, an ML-based sleep-stage classifier, against expert-corrected ground truth across 2.0M+ epochs from 47 recordings — 93.7% overall agreement, Cohen's κ of 0.88.",
+          "Those aggregate numbers hid a dose-dependent failure: REM detection was stable from saline through 4 ng of apamin, then collapsed 32 points at 5 ng (77.9% → 45.7%), with REM misread as Wake rather than NREM. Raw automated scores alone would have flipped the study's conclusion at 2 ng and 5 ng.",
+          "Presented at the Stanford Biology Summer Undergraduate Research Program (BSURP), with Elsa Pittaras and H. Craig Heller.",
         ],
         link: { label: "read the technical case study", to: "/work/somnivore" },
+        secondaryLink: { label: "view the research poster", to: "/somnivore-poster.pdf", external: true },
       },
     ],
   },
@@ -28,23 +32,25 @@ export const researchAreas: ResearchArea[] = [
     area: "environmental health and kidney disease",
     entries: [
       {
-        title: "chronic kidney disease of unknown etiology in sri lanka",
-        affiliation: "Stanford Wu Tsai Human Performance Alliance · 2026",
+        title: "occupational heat exposure and kidney health in sri lanka",
+        affiliation: "Stanford Center for Tubulointerstitial Kidney Disease · 2026",
         body: [
-          "Research involving chronic kidney disease of unknown etiology in Sri Lanka, examining occupational heat exposure, physiological strain, and potential relationships with kidney health.",
+          "Contributed to a Stanford–Sri Lanka research collaboration investigating chronic kidney disease of unknown etiology (CKDu) among agricultural workers in rural Sri Lanka.",
+          "Participated in weekly research meetings and contributed to the design of a longitudinal study integrating occupational heat exposure, environmental measurements, wearable physiological monitoring, self-reported symptoms, and kidney biomarkers. Developed a proposal examining the relationship between heat exposure, physiological strain, and kidney health.",
+          "This work strengthened my interest in using quantitative methods to investigate clinically important questions in populations often underrepresented in biomedical research.",
         ],
       },
     ],
   },
   {
-    area: "human variation and representation in research",
+    area: "human variation and the representativeness of research data",
     entries: [
       {
         title: "how representative is human biometric data?",
         affiliation: "University of Kelaniya · 2023 — 2025",
         body: [
-          "First-author research examining craniofacial variation among Sri Lanka's Indigenous Vedda community. I built and analyzed an original craniofacial dataset and examined how variation is distributed across the population.",
-          "The work resulted in a first-author publication in the International Journal of Morphology. It shaped my interest in the representativeness of scientific datasets and the populations that research may overlook.",
+          "First-author research examining craniofacial variation among Sri Lanka's Indigenous Vedda community. I built and analyzed an original set of craniofacial measurements and examined how variation is distributed across the population.",
+          "The work resulted in a first-author publication in the International Journal of Morphology. It shaped my interest in how well scientific datasets represent the populations they describe, and in the people research may overlook.",
         ],
         link: {
           label: "read the paper",

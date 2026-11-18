@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Page } from "@/components/Page";
+import { Reveal } from "@/components/Reveal";
 import { now, nowUpdated } from "@/content/now";
 
 export const Route = createFileRoute("/now")({
@@ -19,16 +20,20 @@ export const Route = createFileRoute("/now")({
 
 function NowPage() {
   return (
-    <Page title="now">
-      <dl className="space-y-8">
-        {now.map((entry) => (
-          <div key={entry.label}>
-            <dt className="meta lowercase">{entry.label}</dt>
-            <dd className="mt-1">{entry.value}</dd>
-          </div>
+    <Page title="now" deck="What I’m teaching, researching, and building this season.">
+      <dl>
+        {now.map((entry, i) => (
+          <Reveal
+            key={entry.label}
+            delay={i * 70}
+            className="grid gap-2 border-t border-foreground/80 py-6 sm:grid-cols-[12rem_1fr] sm:gap-8"
+          >
+            <dt className="display text-2xl text-accent italic">{entry.label}</dt>
+            <dd className="measure text-lg">{entry.value}</dd>
+          </Reveal>
         ))}
       </dl>
-      <p className="meta mt-20 lowercase">last updated — {nowUpdated}</p>
+      <p className="meta mt-16">last updated — {nowUpdated}</p>
     </Page>
   );
 }

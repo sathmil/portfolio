@@ -81,14 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "computer science @ stanford. exploring the intersection of ai, medicine, and policy.",
+          "computer science @ stanford. building and studying intelligent systems that people can trust.",
       },
       { name: "author", content: "Sathmi Liyanage" },
       { property: "og:title", content: "sathmi liyanage" },
       {
         property: "og:description",
         content:
-          "computer science @ stanford. exploring the intersection of ai, medicine, and policy.",
+          "computer science @ stanford. building and studying intelligent systems that people can trust.",
       },
       { property: "og:type", content: "website" },
       { property: "og:image", content: "https://sathmi.vercel.app/headshot.png" },
@@ -103,10 +103,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=JetBrains+Mono:wght@400&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..800;1,400..800&family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..600&family=Libre+Franklin:wght@400;500;700&family=JetBrains+Mono:wght@400&display=swap",
       },
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
     ],
+    // marks the page as JS-enabled so scroll-reveal styles only hide content they can show again
+    scripts: [{ children: "document.documentElement.classList.add('js')" }],
   }),
 
   shellComponent: RootShell,
@@ -117,7 +119,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <HeadContent />
       </head>

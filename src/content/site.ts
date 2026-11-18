@@ -1,6 +1,8 @@
 export const site = {
   name: "sathmi liyanage",
-  identity: "computer science @ stanford. exploring the intersection of ai, medicine, and policy.",
+  identity: "computer science @ stanford. building and studying intelligent systems that people can trust.",
+  intro:
+    "I'm interested in machine learning, information retrieval, and how computational tools shape decisions — particularly in healthcare. My work spans search infrastructure, clinical research, and evaluating automated systems when their failures have real consequences.",
   resumeUrl: "/resume.pdf",
   links: {
     github: "https://github.com/sathmil",

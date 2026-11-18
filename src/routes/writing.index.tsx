@@ -23,15 +23,15 @@ function WritingPage() {
   const visible = filter === "all" ? posts : posts.filter((p) => p.category === filter);
 
   return (
-    <Page title="writing">
-      <div className="mb-12 flex flex-wrap gap-x-4 gap-y-1 lowercase">
+    <Page title="writing" deck="Essays, poems, and notes — mostly about people, places, and what they leave out.">
+      <div className="mb-12 flex flex-wrap gap-x-5 gap-y-2 border-y py-3 font-sans text-[0.72rem] font-medium tracking-[0.16em] uppercase">
         {categories.map((category) => (
           <button
             key={category}
             type="button"
             onClick={() => setFilter(category)}
             aria-pressed={filter === category}
-            className={`link text-sm ${filter === category ? "text-foreground" : "text-faint"}`}
+            className={`transition-colors hover:text-accent ${filter === category ? "text-accent" : "text-faint"}`}
           >
             {category}
           </button>
@@ -43,8 +43,12 @@ function WritingPage() {
       ) : (
         <ul>
           {visible.map((post) => (
-            <li key={post.slug} className="border-t py-6">
-              <Link to="/writing/$slug" params={{ slug: post.slug }} className="link text-xl">
+            <li key={post.slug} className="border-t border-foreground/80 py-7">
+              <Link
+                to="/writing/$slug"
+                params={{ slug: post.slug }}
+                className="font-display text-2xl transition-colors hover:text-accent sm:text-3xl"
+              >
                 {post.title}
               </Link>
               {post.description ? (

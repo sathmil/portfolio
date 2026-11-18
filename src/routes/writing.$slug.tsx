@@ -1,4 +1,4 @@
-import { createFileRoute, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { Page } from "@/components/Page";
 import { posts } from "@/content/writing";
 
@@ -34,16 +34,30 @@ function PostPage() {
 
   return (
     <Page>
-      <article className="measure">
-        <h1 className="text-2xl">{post.title}</h1>
-        <p className="meta mt-3">
-          {post.category} · {post.date}
-        </p>
-        <div className="mt-10 space-y-6 text-[1.075rem] leading-8">
-          {post.body.map((paragraph) => (
-            <p key={paragraph}>{paragraph}</p>
+      <article className="mx-auto max-w-2xl">
+        <header className="rise text-center">
+          <Link to="/writing" className="kicker">
+            {post.category}
+          </Link>
+          <h1 className="display mt-6 text-4xl sm:text-6xl">{post.title}</h1>
+          <p className="meta mt-6">{post.date}</p>
+          <div className="mx-auto mt-10 w-16 border-t-2 border-accent" />
+        </header>
+        <div className="mt-12 space-y-6 text-[1.125rem] leading-8">
+          {post.body.map((paragraph, i) => (
+            <p key={`${i}-${paragraph}`} className={i === 0 ? "dropcap" : undefined}>
+              {paragraph}
+            </p>
           ))}
         </div>
+        <p className="mt-16 border-t pt-6 text-center">
+          <Link
+            to="/writing"
+            className="font-sans text-[0.72rem] font-bold tracking-[0.16em] text-accent uppercase hover:underline"
+          >
+            ← more writing
+          </Link>
+        </p>
       </article>
     </Page>
   );

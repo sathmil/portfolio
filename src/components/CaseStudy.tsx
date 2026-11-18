@@ -13,17 +13,17 @@ export function CaseStudyHeader({
   links?: Array<{ label: string; href: string }>;
 }) {
   return (
-    <header className="mb-20">
-      <Link to="/work" className="meta link lowercase">
-        ← work
+    <header className="rise mb-20 border-b border-foreground pb-12">
+      <Link to="/work" className="kicker">
+        work
       </Link>
-      <h1 className="mt-8 text-2xl lowercase">{title}</h1>
+      <h1 className="display mt-6 text-4xl lowercase sm:text-6xl">{title}</h1>
       {subtitle ? (
-        <p className="measure mt-3 text-lg text-muted-foreground italic">{subtitle}</p>
+        <p className="measure mt-5 text-xl text-muted-foreground italic">{subtitle}</p>
       ) : null}
       <p className="meta mt-6">{meta}</p>
       {links?.length ? (
-        <p className="mt-4 flex gap-4 text-sm lowercase">
+        <p className="mt-5 flex flex-wrap gap-5 font-sans text-[0.72rem] font-bold tracking-[0.16em] text-accent uppercase">
           {links.map((l) => (
             <a key={l.href} className="link" href={l.href} target="_blank" rel="noreferrer">
               {l.label} ↗
@@ -46,8 +46,9 @@ export function Chapter({
 }) {
   return (
     <section className="mb-20">
-      <h2 className="meta mb-6 lowercase">
-        {index} / {title}
+      <h2 className="mb-6 flex items-baseline gap-4">
+        <span className="display text-4xl text-accent italic">{index}</span>
+        <span className="kicker">{title}</span>
       </h2>
       <div className="measure space-y-5">{children}</div>
     </section>

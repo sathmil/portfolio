@@ -1,29 +1,28 @@
-export const nowUpdated = "october 2026";
+export const nowUpdated = "november 2026";
 
 /** Add or remove entries freely; empty fields are simply left out. */
 export const now: Array<{ label: string; value: string }> = [
   {
-    label: "studying",
-    value:
-      "computer science @ stanford, with interests in machine learning, medicine, and technology policy.",
-  },
-  {
     label: "teaching",
-    value: "section leader for Stanford's introductory computer science program.",
+    value:
+      "CS106B section leader @ Stanford — weekly sections on data structures and programming methodology.",
   },
   {
-    label: "exploring",
+    label: "researching",
     value:
-      "how machine learning can support clinical decision-making, improve healthcare access, and better serve underrepresented populations.",
+      "automated sleep staging and classifier validation @ Stanford Heller Laboratory; occupational heat exposure and kidney health @ Stanford Center for Tubulointerstitial Kidney Disease.",
   },
   {
     label: "building",
     value:
-      "search and AI-powered tools that make information easier to find, understand, and trust.",
+      "Tried & Told, a search engine for first-person product reviews, and Stackd, a health product-rating platform.",
   },
   {
-    label: "thinking about",
-    value:
-      "the intersection of technical innovation, patient care, and the policies that shape who benefits from emerging technologies.",
+    label: "learning",
+    value: "computer systems, information theory, and applied machine learning.",
+  },
+  {
+    label: "exploring",
+    value: "trustworthy clinical AI, algorithmic fairness, and human-centered decision support.",
   },
 ];
