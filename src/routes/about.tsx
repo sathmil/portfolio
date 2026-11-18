@@ -62,7 +62,7 @@ function AboutPage() {
             measures harms at scale and turns what it finds into better defenses.
           </p>
           <p>
-            Outside of research, I teach computer science as a section leader for CS 106B, write,
+            Outside of research, I teach computer science as a section leader for CS 106A, write,
             and have spent several years building WHO WE ARE, a storytelling initiative centered on
             underrepresented voices.
           </p>

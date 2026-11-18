@@ -5,7 +5,7 @@ export const now: Array<{ label: string; value: string }> = [
   {
     label: "teaching",
     value:
-      "CS106B section leader @ Stanford — weekly sections on data structures and programming methodology.",
+      "CS106A section leader @ Stanford — weekly sections on programming methodology.",
   },
   {
     label: "researching",

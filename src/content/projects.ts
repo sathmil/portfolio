@@ -58,10 +58,10 @@ export const projects: Project[] = [
 export const experience = [
   {
     org: "stanford computer science",
-    role: "cs106b section leader",
+    role: "cs106a section leader",
     period: "september 2026 — present",
     notes: [
-      "Teaches data structures and programming methodology to weekly sections of around 20 students.",
+      "Teaches programming methodology (CS106A) to weekly sections of around 20 students.",
       "Explains complex technical concepts in 1:1 sessions and provides debugging support to 500+ students with varying technical backgrounds.",
     ],
   },

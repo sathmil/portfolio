@@ -973,7 +973,7 @@ now
 
 teaching
 
-CS106B @ Stanford
+CS106A @ Stanford
 
 researching
 

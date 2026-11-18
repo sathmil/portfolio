@@ -30,7 +30,7 @@ export const Route = createFileRoute("/")({
 const numbers = [
   { figure: "2.0M+", label: "sleep epochs validated against expert scoring" },
   { figure: "47,242", label: "statute sections structured for a judicial AI assistant" },
-  { figure: "500+", label: "students supported as a CS106B section leader" },
+  { figure: "500+", label: "students supported as a CS106A section leader" },
   { figure: "50+", label: "first-person stories published through WHO WE ARE" },
 ];
 
