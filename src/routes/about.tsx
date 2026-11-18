@@ -9,12 +9,12 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Sathmi Liyanage: computer science at Stanford, interested in machine learning, information retrieval, and trustworthy AI for healthcare.",
+          "Sathmi Liyanage: computer science at Stanford, interested in systems and security, and how attacks, abuse, and failures affect real people.",
       },
       { property: "og:title", content: "about — sathmi liyanage" },
       {
         property: "og:description",
-        content: "Computer science, trustworthy AI, and the people data fails to represent.",
+        content: "Computer science, security, and the people systems fail.",
       },
     ],
   }),
@@ -31,7 +31,7 @@ const distinctions = [
 
 function AboutPage() {
   return (
-    <Page title="about" deck="Computer science, trustworthy AI, and the people data fails to represent.">
+    <Page title="about" deck="Computer science, security, and the people systems fail.">
       <div className="sm:flex sm:items-start sm:gap-10">
         <img
           src="/headshot.png"
@@ -43,31 +43,28 @@ function AboutPage() {
         />
         <div className="measure space-y-5 text-lg">
           <p>
-            I'm a computer science undergraduate at Stanford interested in machine learning,
-            information retrieval, and the ways computational systems influence human decisions.
+            I’m a computer science undergraduate at Stanford interested in systems and security,
+            especially in understanding how attacks, abuse, and failures play out in the real world,
+            and who bears the cost.
           </p>
           <p>
-            My path into computer science started outside of it. Before working on search engines
-            and automated classifiers, I studied craniofacial variation among Sri Lanka's Indigenous
-            Vedda community, conducted ethnographic interviews, and participated in biomedical
-            research. Those experiences left me with a question that still shapes my work: what
-            happens when the information we collect, represent, or analyze fails to capture the
-            people it is supposed to describe?
-          </p>
-          <p>
-            Today, I work across software engineering and biomedical research. I've built search and
-            retrieval systems, investigated the reliability of automated sleep-scoring methods, and
+            My path into computer science started outside of it. I studied craniofacial variation
+            among Sri Lanka’s Indigenous Vedda community, conducted ethnographic interviews, and
             contributed to research on occupational heat exposure and kidney health among
-            agricultural workers in Sri Lanka.
+            agricultural workers in Sri Lanka. Those experiences left me with a question that still
+            shapes my work: what happens when the systems we build fail the people who depend on
+            them?
           </p>
           <p>
-            I'm particularly interested in applying rigorous computational methods to meaningful
-            clinical questions, and in understanding how we can make AI systems more reliable,
-            interpretable, and equitable.
+            In computer science, I first explored that question through automated systems. I
+            investigated the reliability of automated sleep-scoring methods and evaluated how LLMs
+            compare with human judgment. Now I’m going deeper into how software actually runs,
+            breaks, and can be made safer. I’m especially drawn to empirical security research that
+            measures harms at scale and turns what it finds into better defenses.
           </p>
           <p>
-            Outside of research and engineering, I teach computer science at Stanford, write, and
-            have spent several years building WHO WE ARE, a storytelling initiative centered on
+            Outside of research, I teach computer science as a section leader for CS 106B, write,
+            and have spent several years building WHO WE ARE, a storytelling initiative centered on
             underrepresented voices.
           </p>
         </div>
