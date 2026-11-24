@@ -20,7 +20,7 @@ export const Route = createFileRoute("/now")({
 
 function NowPage() {
   return (
-    <Page title="now" deck="What I’m teaching, researching, and building this season.">
+    <Page title="now" deck="What I’m researching, teaching, and learning this season.">
       <dl>
         {now.map((entry, i) => (
           <Reveal

@@ -1,8 +1,8 @@
 export const site = {
   name: "sathmi liyanage",
-  identity: "computer science @ stanford. building and breaking the systems people depend on.",
+  identity: "computer science @ stanford. testing whether the automated systems people depend on actually work.",
   intro:
-    "I’m interested in systems and security, especially empirical work on how attacks, abuse, and failures affect real people online. Before this, I did sleep research in a neuroscience lab and evaluated how automated systems hold up when their mistakes matter. Now I’m going deeper into the low-level side: how software actually runs, breaks, and can be made safer.",
+    "Sathmi studies how automated systems fail when their mistakes matter, from AI that gives students feedback to the software and security systems people rely on. In a neuroscience lab, she found that a sleep-scoring classifier with high overall agreement broke down silently under specific conditions. Now she’s asking the same question of educational AI: when an LLM judges feedback on student code, does it agree with expert teachers, and does that feedback actually help students learn?",
   resumeUrl: "/resume.pdf",
   links: {
     github: "https://github.com/sathmil",

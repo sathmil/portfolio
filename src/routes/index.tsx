@@ -14,13 +14,13 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Sathmi Liyanage — computer science at Stanford. Building and breaking the systems people depend on, with a focus on systems and security.",
+          "Sathmi Liyanage — computer science at Stanford. Testing whether the automated systems people depend on actually work, from sleep-scoring classifiers to AI feedback on student code.",
       },
       { property: "og:title", content: "sathmi liyanage" },
       {
         property: "og:description",
         content:
-          "computer science @ stanford. building and breaking the systems people depend on.",
+          "computer science @ stanford. testing whether the automated systems people depend on actually work.",
       },
     ],
   }),
@@ -92,8 +92,8 @@ function Index() {
           <div className="rise" style={{ ["--rise-delay" as string]: "150ms" }}>
             <p className="kicker">computer science @ stanford</p>
             <p className="display mt-6 text-4xl sm:text-6xl">
-              Building and breaking{" "}
-              <span className="text-accent italic">the systems people depend on.</span>
+              Testing whether the automated systems people depend on{" "}
+              <span className="text-accent italic">actually work.</span>
             </p>
             <p className="measure mt-8 text-lg text-muted-foreground">
               {site.intro}
@@ -161,10 +161,13 @@ function Index() {
                 when a sleep-scoring classifier fails silently
               </h2>
               <p className="measure mt-4 text-muted-foreground">
-                At Stanford’s Heller Laboratory, I validated an automated sleep-stage classifier
-                across 2.0M+ epochs. It looked excellent in aggregate — 93.7% agreement — yet its
-                REM detection collapsed 32 points at the highest drug dose, misreading REM as Wake.
-                Raw automated scores alone would have flipped the study’s conclusion.
+                A sleep-stage classifier at Stanford’s Heller Lab agreed with expert scorers 93.7% of
+                the time across 2.0M+ epochs. By any benchmark, it worked. Then I broke the data
+                apart by dose. At the highest one, REM detection fell 32 points, with REM misread as
+                Wake. Report the headline number and the study’s conclusion flips.
+              </p>
+              <p className="measure mt-4 italic">
+                The same question now drives my work on evaluating AI feedback in education.
               </p>
               <div className="mt-6 flex flex-wrap gap-5 font-sans text-[0.72rem] font-bold tracking-[0.16em] text-accent uppercase">
                 <Link to="/work/$slug" params={{ slug: "somnivore" }} className="link">

@@ -10,7 +10,7 @@ export const Route = createFileRoute("/work/")({
       {
         name: "description",
         content:
-          "Professional engineering work and selected projects in search infrastructure, applied AI, and evaluating automated systems.",
+          "Professional engineering work and selected projects in evaluating automated systems, LLM evaluation, and applied AI.",
       },
       { property: "og:title", content: "work — sathmi liyanage" },
       {
@@ -26,7 +26,7 @@ function WorkPage() {
   return (
     <Page
       title="work"
-      deck="Search infrastructure, applied AI, and the evaluation of automated systems."
+      deck="Evaluating automated systems, and the software behind them."
     >
       <Section label="professional">
         <ul>

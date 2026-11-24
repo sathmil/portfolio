@@ -9,13 +9,13 @@ export const Route = createFileRoute("/research")({
       {
         name: "description",
         content:
-          "Research on the reliability of automated analysis, occupational heat exposure and kidney health, and the representativeness of human research data.",
+          "Research on whether automated systems actually work: LLM feedback on student code, sleep-scoring classifier validation, plus earlier work on environmental health and the representativeness of research data.",
       },
       { property: "og:title", content: "research — sathmi liyanage" },
       {
         property: "og:description",
         content:
-          "Classifier validation, environmental health, and representation in scientific datasets.",
+          "Evaluating AI feedback in education, classifier validation, and who scientific data represents.",
       },
     ],
   }),
@@ -55,7 +55,7 @@ function ResearchPage() {
   return (
     <Page
       title="research"
-      deck="Classifier validation, environmental health, and who scientific data actually represents."
+      deck="Testing whether automated systems actually work: from sleep-scoring classifiers to AI feedback on student code."
     >
       {researchAreas.map((area) => (
         <Section key={area.area} label={area.area}>

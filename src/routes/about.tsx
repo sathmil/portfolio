@@ -43,28 +43,27 @@ function AboutPage() {
         />
         <div className="measure space-y-5 text-lg">
           <p>
-            I’m a computer science undergraduate at Stanford interested in systems and security,
-            especially in understanding how attacks, abuse, and failures play out in the real world,
-            and who bears the cost.
+            I’m a Stanford CS sophomore working on systems and security. One question drives all of
+            it: when a system fails, who pays?
           </p>
           <p>
-            My path into computer science started outside of it. I studied craniofacial variation
-            among Sri Lanka’s Indigenous Vedda community, conducted ethnographic interviews, and
-            contributed to research on occupational heat exposure and kidney health among
-            agricultural workers in Sri Lanka. Those experiences left me with a question that still
-            shapes my work: what happens when the systems we build fail the people who depend on
-            them?
+            I started outside computer science. I measured craniofacial variation in Sri Lanka’s
+            Indigenous Vedda community and published it as a first author. I conducted ethnographic
+            interviews, and helped design a study of heat exposure and kidney disease among Sri
+            Lankan farm workers. Every time, the same pattern: the people a system overlooks are the
+            ones who absorb its failures.
           </p>
           <p>
-            In computer science, I first explored that question through automated systems. I
-            investigated the reliability of automated sleep-scoring methods. Now I’m going deeper into how software actually runs,
-            breaks, and can be made safer. I’m especially drawn to empirical security research that
-            measures harms at scale and turns what it finds into better defenses.
+            In computer science, I found that pattern in the numbers. A sleep classifier I validated
+            agreed with experts 93.7% of the time, and quietly lost its REM detection under one drug
+            dose. Accuracy reported alone is a vanity metric. Now I’m asking the same question of
+            educational AI: when an LLM judges feedback on student code, does it agree with expert
+            teachers, and does that feedback actually help students learn?
           </p>
           <p>
-            Outside of research, I teach computer science as a section leader for CS 106A, write,
-            and have spent several years building WHO WE ARE, a storytelling initiative centered on
-            underrepresented voices.
+            When I have a target, I go tunnel-vision. That’s how I won gold at a world karate
+            championship. Outside research, I’m a CS 106A section leader, I write, and I’ve spent
+            years building WHO WE ARE, a storytelling initiative for underrepresented voices.
           </p>
         </div>
       </div>
