@@ -6,7 +6,11 @@ export type Post = {
   description?: string;
   category: WritingCategory;
   date: string; // display date
-  /** Paragraphs of the piece, kept verbatim. */
+  /**
+   * Paragraphs of the piece, kept verbatim. Optional light formatting:
+   * "## " starts a subheading, "- " a bullet (consecutive ones form a list),
+   * **bold** and *italic* work inline.
+   */
   body: string[];
 };
 
@@ -15,6 +19,46 @@ export type Post = {
  * the archive, the filters and /writing/[slug] all read from this list.
  */
 export const posts: Post[] = [
+  {
+    slug: "i-read-the-gpt-surprise-paper",
+    title: "I Read the “GPT Surprise” Paper. I Have Questions.",
+    description:
+      "A Stanford trial offered GPT-4 to thousands of beginner programmers. Few used it, more quit, and the ones who used it did better.",
+    category: "research",
+    date: "November 25, 2026",
+    body: [
+      "I went into this paper with a prediction ready. A Stanford team gave thousands of beginner programmers free access to GPT-4, so obviously students would pile onto it. Then they’d either learn a lot faster or cheat a lot more.",
+      "I was wrong on both counts, and the paper’s title more or less warns you: *The GPT Surprise*.",
+      "## The setup, quickly",
+      "The experiment ran inside Code in Place, Stanford’s free online intro-to-Python course. Of the 5,831 students still active after week one, from 146 countries, 60% got an email announcing a GPT-4 chat built into the course. The other 40% got nothing. The bot was prompted to tutor rather than hand out solutions. A few weeks later, everyone was invited to an optional diagnostic exam.",
+      "It’s a clean design: a real randomized trial, a huge sample, and a real course rather than a lab.",
+      "## Reaction #1: Wait, almost nobody used it?",
+      "Only 14.2% of the students offered GPT-4 ever opened it.",
+      "That genuinely surprised me. The usual worry is that students will hand their brains over to AI on day one. Here, a free, built-in GPT-4 sat one click away, and six out of seven students ignored it.",
+      "**My question:** Was this the tool, or the timing? The study ran in spring 2023. Would adoption look completely different now that AI is part of everyone’s daily life?",
+      "## Reaction #2: The offer made people quit?",
+      "This is the part I had to read twice. Simply being offered GPT-4 made students less likely to show up. Exam participation dropped from 48.5% in the control group to 44.1%. Homework completion fell by a similar amount, even though the two groups had looked identical before the email went out.",
+      "The authors point out how strange this is. Every earlier experiment in this same course, announced the same way, raised engagement, because new features normally give a novelty bump. This one did the opposite.",
+      "The authors offer four explanations, and I found myself nodding at all of them:",
+      "- **Job anxiety.** Nearly half the class enrolled to land a programming job. An email that basically says “AI can code now” might make that goal feel pointless. The biggest drops came from job-seeking-age learners (23 to 40).",
+      "- **Distrust of AI.** Plenty of people are uneasy about AI, and a course built around human connection suddenly pushing a chatbot could feel off.",
+      "- **“Why am I even trying?”** Struggling with a loop while a machine writes code effortlessly is a rough thing to feel when you’re trying to see yourself as a coder.",
+      "- **They found something better.** The hopeful version: some students discovered ChatGPT, left to learn there, and simply disappeared from the course’s data.",
+      "**My question:** Which one is it? The paper can’t tell these apart, and they lead to very different conclusions. “Students got discouraged” and “students found a better teacher” look the same in the data, but they’re opposite outcomes.",
+      "## Reaction #3: Where you live changed everything",
+      "Among students from low-HDI countries, such as Nigeria, Haiti, Ethiopia and Pakistan, the effect flipped. 42.3% of those offered GPT-4 took the exam, compared with 27.5% of those who weren’t.",
+      "This is the most hopeful finding in the paper, and also the shakiest. Only 180 students were in that group, and the result doesn’t hold up after the authors correct for running many tests.",
+      "**My question:** If this replicates, what’s driving it? Is it higher trust in AI (surveys do find that), less access to other help, or something else? And should courses offer AI support differently depending on who’s taking them?",
+      "## Reaction #4: The people who used it did better",
+      "For the 14% who adopted GPT-4, the authors estimate exam scores about 6.8 percentage points higher than those students would otherwise have earned. They used a careful statistical method so they weren’t just comparing motivated students with everyone else. The chat logs suggest adopters mostly asked it to explain concepts, not to do their work.",
+      "This was the least surprising part to me, since one-on-one tutoring is famously effective. Still, the confidence interval is wide.",
+      "**My question:** How did adopters use it? Did people who asked “why” questions gain more than people who pasted in error messages? The authors flag this for future work, and I really want to see it.",
+      "## So what do I take away?",
+      "I expected “AI helps” or “AI hurts.” Instead the answer was “it depends, and in more ways than you’d expect.” The same email helped the students who used the tool. It quietly pushed away a bigger group who never did, and it may have pulled in learners who usually get left out.",
+      "The question I keep coming back to: if a tool raises scores for the people who use it but lowers participation overall, is it helping the class? I don’t think there’s an easy answer. What I’m sure of is that anyone adding AI to a classroom should track who keeps showing up, not just test scores.",
+      "Paper: Nie, Chandak, Suzara, Malik, Woodrow, Peng, Sahami, Brunskill and Piech, *The GPT Surprise: Offering Large Language Model Chat in a Massive Coding Class Reduced Engagement but Increased Adopters’ Exam Performances*, Stanford University.",
+    ],
+  },
   {
     slug: "a-journey-to-sri-pada-a-night-to-remember",
     title: "A Journey to Sri Pada: A Night to Remember",

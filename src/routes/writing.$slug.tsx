@@ -29,6 +29,48 @@ export const Route = createFileRoute("/writing/$slug")({
   component: PostPage,
 });
 
+type Block =
+  | { kind: "paragraph"; text: string }
+  | { kind: "heading"; text: string }
+  | { kind: "list"; items: string[] };
+
+/** "## " lines become subheadings; consecutive "- " lines become one list. */
+function groupBlocks(body: string[]): Block[] {
+  const blocks: Block[] = [];
+  for (const line of body) {
+    if (line.startsWith("## ")) {
+      blocks.push({ kind: "heading", text: line.slice(3) });
+    } else if (line.startsWith("- ")) {
+      const last = blocks[blocks.length - 1];
+      if (last?.kind === "list") last.items.push(line.slice(2));
+      else blocks.push({ kind: "list", items: [line.slice(2)] });
+    } else {
+      blocks.push({ kind: "paragraph", text: line });
+    }
+  }
+  return blocks;
+}
+
+/** Renders **bold** and *italic*; everything else is plain text. */
+function Inline({ text }: { text: string }) {
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).filter(Boolean);
+  return (
+    <>
+      {parts.map((part, i) =>
+        part.startsWith("**") && part.endsWith("**") ? (
+          <strong key={i} className="font-semibold">
+            {part.slice(2, -2)}
+          </strong>
+        ) : part.startsWith("*") && part.endsWith("*") && part.length > 2 ? (
+          <em key={i}>{part.slice(1, -1)}</em>
+        ) : (
+          part
+        ),
+      )}
+    </>
+  );
+}
+
 function PostPage() {
   const { post } = Route.useLoaderData();
 
@@ -44,11 +86,25 @@ function PostPage() {
           <div className="mx-auto mt-10 w-16 border-t-2 border-accent" />
         </header>
         <div className="mt-12 space-y-6 text-[1.125rem] leading-8">
-          {post.body.map((paragraph, i) => (
-            <p key={`${i}-${paragraph}`} className={i === 0 ? "dropcap" : undefined}>
-              {paragraph}
-            </p>
-          ))}
+          {groupBlocks(post.body).map((block, i) =>
+            block.kind === "heading" ? (
+              <h2 key={i} className="!mt-12 text-2xl sm:text-3xl">
+                <Inline text={block.text} />
+              </h2>
+            ) : block.kind === "list" ? (
+              <ul key={i} className="list-disc space-y-3 pl-6 marker:text-accent">
+                {block.items.map((item) => (
+                  <li key={item}>
+                    <Inline text={item} />
+                  </li>
+                ))}
+              </ul>
+            ) : (
+              <p key={i} className={i === 0 ? "dropcap" : undefined}>
+                <Inline text={block.text} />
+              </p>
+            ),
+          )}
         </div>
         <p className="mt-16 border-t pt-6 text-center">
           <Link
