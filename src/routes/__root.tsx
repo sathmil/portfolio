@@ -93,7 +93,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "computer science @ stanford. testing whether the automated systems people depend on actually work.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://sathmi.vercel.app/headshot.png" },
+      { property: "og:image", content: "https://www.sathmiliyanage.com/headshot.png" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [

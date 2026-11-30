@@ -1,12 +1,10 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { Page } from "@/components/Page";
 import { projects } from "@/content/projects";
-import { TriedAndTold } from "@/components/case-studies/TriedAndTold";
 import { Somnivore } from "@/components/case-studies/Somnivore";
 import { Stackd } from "@/components/case-studies/Stackd";
 
 const caseStudies: Record<string, () => React.JSX.Element> = {
-  "tried-and-told": TriedAndTold,
   somnivore: Somnivore,
   stackd: Stackd,
 };

@@ -10,7 +10,7 @@ export const now: Array<{ label: string; value: string }> = [
   {
     label: "teaching",
     value:
-      "CS106A section leader @ Stanford — weekly sections on programming methodology.",
+      "CS106 section leader @ Stanford — weekly sections of ~20 students in a 500+ student course.",
   },
   {
     label: "learning",
@@ -20,7 +20,7 @@ export const now: Array<{ label: string; value: string }> = [
   {
     label: "building",
     value:
-      "Stackd, a health product-rating platform, and Tried & Told, a search engine for first-person product reviews.",
+      "Stackd, an experimental health product-rating platform.",
   },
   {
     label: "previously",

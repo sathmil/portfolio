@@ -51,9 +51,11 @@ function groupBlocks(body: string[]): Block[] {
   return blocks;
 }
 
-/** Renders **bold** and *italic*; everything else is plain text. */
+/** Renders **bold**, *italic* and [links](url); everything else is plain text. */
 function Inline({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g).filter(Boolean);
+  const parts = text
+    .split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))/g)
+    .filter(Boolean);
   return (
     <>
       {parts.map((part, i) =>
@@ -63,6 +65,16 @@ function Inline({ text }: { text: string }) {
           </strong>
         ) : part.startsWith("*") && part.endsWith("*") && part.length > 2 ? (
           <em key={i}>{part.slice(1, -1)}</em>
+        ) : part.startsWith("[") && part.endsWith(")") ? (
+          <a
+            key={i}
+            className="link"
+            href={part.slice(part.indexOf("](") + 2, -1)}
+            target="_blank"
+            rel="noreferrer"
+          >
+            {part.slice(1, part.indexOf("]("))}
+          </a>
         ) : (
           part
         ),

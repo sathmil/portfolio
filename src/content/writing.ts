@@ -1,4 +1,4 @@
-export type WritingCategory = "essays" | "technical" | "research" | "notes" | "health & policy";
+export type WritingCategory = "essays" | "poems" | "research";
 
 export type Post = {
   slug: string;
@@ -23,7 +23,7 @@ export const posts: Post[] = [
     slug: "i-read-the-gpt-surprise-paper",
     title: "I Read the “GPT Surprise” Paper. I Have Questions.",
     description:
-      "A Stanford trial offered GPT-4 to thousands of beginner programmers. Few used it, more quit, and the ones who used it did better.",
+      "A Stanford trial offered GPT-4 to thousands of beginner programmers. Few used it, engagement dropped, and the ones who used it did better.",
     category: "research",
     date: "November 25, 2026",
     body: [
@@ -36,11 +36,11 @@ export const posts: Post[] = [
       "Only 14.2% of the students offered GPT-4 ever opened it.",
       "That genuinely surprised me. The usual worry is that students will hand their brains over to AI on day one. Here, a free, built-in GPT-4 sat one click away, and six out of seven students ignored it.",
       "**My question:** Was this the tool, or the timing? The study ran in spring 2023. Would adoption look completely different now that AI is part of everyone’s daily life?",
-      "## Reaction #2: The offer made people quit?",
+      "## Reaction #2: The offer made people pull back?",
       "This is the part I had to read twice. Simply being offered GPT-4 made students less likely to show up. Exam participation dropped from 48.5% in the control group to 44.1%. Homework completion fell by a similar amount, even though the two groups had looked identical before the email went out.",
       "The authors point out how strange this is. Every earlier experiment in this same course, announced the same way, raised engagement, because new features normally give a novelty bump. This one did the opposite.",
       "The authors offer four explanations, and I found myself nodding at all of them:",
-      "- **Job anxiety.** Nearly half the class enrolled to land a programming job. An email that basically says “AI can code now” might make that goal feel pointless. The biggest drops came from job-seeking-age learners (23 to 40).",
+      "- **Job anxiety.** Nearly half the class enrolled to land a programming job. An email that basically says “AI can code now” might make that goal feel pointless. The biggest drops came from job-seeking-age learners (22 to 40).",
       "- **Distrust of AI.** Plenty of people are uneasy about AI, and a course built around human connection suddenly pushing a chatbot could feel off.",
       "- **“Why am I even trying?”** Struggling with a loop while a machine writes code effortlessly is a rough thing to feel when you’re trying to see yourself as a coder.",
       "- **They found something better.** The hopeful version: some students discovered ChatGPT, left to learn there, and simply disappeared from the course’s data.",
@@ -50,18 +50,20 @@ export const posts: Post[] = [
       "This is the most hopeful finding in the paper, and also the shakiest. Only 180 students were in that group, and the result doesn’t hold up after the authors correct for running many tests.",
       "**My question:** If this replicates, what’s driving it? Is it higher trust in AI (surveys do find that), less access to other help, or something else? And should courses offer AI support differently depending on who’s taking them?",
       "## Reaction #4: The people who used it did better",
-      "For the 14% who adopted GPT-4, the authors estimate exam scores about 6.8 percentage points higher than those students would otherwise have earned. They used a careful statistical method so they weren’t just comparing motivated students with everyone else. The chat logs suggest adopters mostly asked it to explain concepts, not to do their work.",
+      "For the 14% who adopted GPT-4, the authors estimate exam scores about 6.8 percentage points higher than those students would otherwise have earned. They used a careful statistical method so they weren’t just comparing motivated students with everyone else. The chat logs suggest students mostly used it to clarify concepts and language details; only 1–4% of conversations tried to get homework answers out of it.",
       "This was the least surprising part to me, since one-on-one tutoring is famously effective. Still, the confidence interval is wide.",
       "**My question:** How did adopters use it? Did people who asked “why” questions gain more than people who pasted in error messages? The authors flag this for future work, and I really want to see it.",
       "## So what do I take away?",
       "I expected “AI helps” or “AI hurts.” Instead the answer was “it depends, and in more ways than you’d expect.” The same email helped the students who used the tool. It quietly pushed away a bigger group who never did, and it may have pulled in learners who usually get left out.",
       "The question I keep coming back to: if a tool raises scores for the people who use it but lowers participation overall, is it helping the class? I don’t think there’s an easy answer. What I’m sure of is that anyone adding AI to a classroom should track who keeps showing up, not just test scores.",
-      "Paper: Nie, Chandak, Suzara, Malik, Woodrow, Peng, Sahami, Brunskill and Piech, *The GPT Surprise: Offering Large Language Model Chat in a Massive Coding Class Reduced Engagement but Increased Adopters’ Exam Performances*, Stanford University.",
+      "**Paper:** Allen Nie, Yash Chandak, Miroslav Suzara, Ali Malik, Juliette Woodrow, Matt Peng, Mehran Sahami, Emma Brunskill and Chris Piech (2025). *The GPT Surprise: Offering Large Language Model Chat in a Massive Coding Class Reduced Engagement but Increased Adopters’ Exam Performances.* ACM Conference on Learning @ Scale (L@S 2025). [arXiv:2407.09975](https://arxiv.org/abs/2407.09975)",
     ],
   },
   {
     slug: "a-journey-to-sri-pada-a-night-to-remember",
     title: "A Journey to Sri Pada: A Night to Remember",
+    description:
+      "a night climb up 5,500 steps of a mountain sacred to four religions, and the sunrise that never showed.",
     category: "essays",
     date: "January 11, 2025",
     body: [
@@ -83,41 +85,47 @@ export const posts: Post[] = [
   },
   {
     slug: "the-anthropology-of-fashion-examples",
-    title: "the anthropology of fashion: examples",
+    title: "the anthropology of fashion",
+    description:
+      "what steve jobs, harry styles, and sagging jeans say about how clothing carries meaning, and who gets to decide it.",
     category: "essays",
     date: "December 6, 2024",
     body: [
-      "fashion is an incredible way in which people express themselves, as it essentially is how they choose to present themselves to society. it often is dismissed as a minimal, superficial device, but it truly is able to represent a person in a holistic manner.",
-      "it can easily be argued that sometimes, people dress in order to simply cover their body; that itself explains a large deal about the person. they clearly do not value the appearance of their clothing, and this can give insight to other values they may hold.",
-      "steve jobs, for example, wore the same thing every day, and his reasoning for this is that the less time he spent making decisions would result in more time and energy for important things. this reveals steve jobs’ values, which does not include his clothing, which he considers trivial.",
-      "by stark comparison, harry styles puts a grand deal of thought into his clothing, and wears flamboyant pieces in order to express himself fully. he dresses in feminine clothes to challenge gender norms, promote inclusivity, but most importantly, to express himself. he differs from steve jobs due to his deliberate choices in his sense of style to use his position as a celebrity to create acceptance in the world.",
-      "people often misinterpret choices of fashion as a stereotype. an example is sagging jeans, which are often seen as a form of rebellion against societal norms and authority. however, as this style became popular within the hip hop and street culture, it became a symbol of resistance and non-conformity. although many frown upon this style, those who wear it may view it as a sense of community and unity.",
-      "at times, people steal elements of cultural fashion because they believe that it looks nice, when it truly is insulting and an example of cultural appropriation. it essentially trivializes cultural symbols, when these rare cultural identities should be preserves and boldened instead. an example is navajo themed clothing, which some non-indigenous people wear flippantly although it is a crucial aspect of native american culture.",
-      "the anthropology of fashion reveals that clothing is much more than a means of adornment. it is a rich expression that encodes social meanings and reflects the complexities of human life. through studying fashion, anthropologists gain insights into cultural identity, social dynamics, and the impacts of globalization. fashion is a mirror that reflects our world, revealing the intricate tapestry of human culture.",
+      "fashion is often dismissed as superficial, but it is one of the most constant ways people tell others who they are. almost everyone makes a choice every morning about how to present themselves to the world, and that choice carries meaning whether or not they intend it to.",
+      "even choosing not to care says something. someone who dresses only to cover their body is still communicating a priority: that their time and attention belong somewhere else.",
+      "steve jobs is the classic example. he wore the same black turtleneck, jeans, and sneakers nearly every day, and explained it as a way to save his decisions for the things he thought mattered. the uniform became so recognizable that his refusal to think about clothing turned into a signature of its own.",
+      "harry styles sits at the opposite end. his clothing is deliberate and often flamboyant — pearls, lace, a gown on the cover of vogue — and it has become part of a public conversation about gender norms in menswear. where jobs used clothing to disappear into his work, styles uses it to be seen, and to make room for others to dress the way he does.",
+      "fashion is also easy to misread from the outside. sagging jeans are often taken as disrespect or rebellion against authority. but within the hip hop and street culture where the style spread, it can signal belonging: a shared identity that outsiders interpret as defiance. the same pair of jeans means different things depending on who is looking.",
+      "that gap between appearance and meaning matters most when clothing crosses cultures. navajo-inspired prints sold as everyday fashion can strip designs of the significance they hold for the people who created them; the navajo nation has gone to court over the commercial use of its name. when cultural symbols are worn only because they look nice, the people they belong to are left out of their own story.",
+      "this is what anthropologists see in clothing: not decoration, but a record of values, belonging, and power. what we wear is shaped by who we are, who we want to be seen as, and who gets to decide what a style means.",
     ],
   },
   {
     slug: "no-time-to-read",
     title: "“no time to read”",
+    description:
+      "i used to be an avid reader. a book that kept me up until 5 am made me ask where that went.",
     category: "essays",
     date: "October 19, 2024",
     body: [
       "i used to be an avid reader. in the car, during the day, instead of going outside, you would always catch me reading a book. the reason for my glasses was reading, not video games or too much screentime like the majority of my generation. i had a vision of me as an author, for a side hustle, worldbuilding and creating the stories that i loved to read.",
-      "however, this has greatly changed. the only reading i do during the school year was macbeth or julius caesar, and, although i write, it’s not the stories that i so badly wanted to tell. i haven’t realized how much i truly have missed reading until i was finally able to pick up a book yesterday.",
+      "however, this has greatly changed. the only reading i do during the school year was Macbeth or Julius Caesar, and, although i write, it’s not the stories that i so badly wanted to tell. i hadn’t realized how much i truly had missed reading until i was finally able to pick up a book yesterday.",
       "i began reading at around 11 pm, and i was cozied up in my bed with my blanket and kindle. the book was so engrossing that i read until 5 am, and the only reason i had slept was because i needed to wake up early the next day. i am a person whose maximum time awake normally is around midnight, whether i’m going on my phone, or with friends, but this book kept me up easily.",
       "i love stories and their ability to transport me, entertain me for so long, and give me hope for the happiness i can achieve in my life. so why was i not reading them?",
       "the real answer to this question is that there is neither a reason nor an excuse. if i had prioritized reading, i certainly would have found time, but unfortunately i did not. my hours of screentime easily could have been reading, but it was not, and this honestly is not something i can change. i genuinely feel like reading fictional stories makes me happy in the moment but does not inherently contribute to my life for the better.",
-      "however, this is extremely different with self help books. these are very helpful to improving as a person, but are not things that i enjoy reading. so is reading fiction pointless? this question is very interesting and is something i will address in my next post.",
+      "however, this is extremely different with self-help books. these are very helpful to improving as a person, but are not things that i enjoy reading. so is reading fiction pointless? this question is very interesting and is something i will address in my next post.",
     ],
   },
   {
     slug: "my-grandfathers-magic",
     title: "my grandfather’s magic",
+    description:
+      "a chapstick, a disappearing trick, and the parts of people we can’t see.",
     category: "essays",
     date: "August 11, 2024",
     body: [
       "my grandfather showed me a tube of chapstick, which i carefully examined. he then made an exaggerated throwing motion towards the window, and, pointing at the red honda that just drove by, confirmed that he had thrown the chapstick into the car.",
-      "i was astonished. i searched through the room, digging through bedsheets, crawling under chairs, even checking his pockets, and i still was unable to locate it. until, of course, when he made it reappear, directly into his hand. starting at that moment, i made it my mission to discover his method of sorcery, because there was absolutely no possibility that magic was real.",
+      "i was astonished. i searched through the room, digging through bedsheets, crawling under chairs, even checking his pockets, and i still was unable to locate it. until, of course, he made it reappear, directly into his hand. starting at that moment, i made it my mission to discover his method of sorcery, because there was absolutely no possibility that magic was real.",
       "i began closely watching him, investigating his movements, and, eventually, i discovered his secret: he had been tucking the tube away in a small space between the mattress and the bed frame.",
       "the workings of humanity seem to be an illusion, as people appear very differently to others due to the misleading perspectives and instilled societal norms. their true self is often hidden in a small space that people are unable to reach, and this is incredibly unfortunate.",
     ],
@@ -125,7 +133,9 @@ export const posts: Post[] = [
   {
     slug: "7-steps-to-loss",
     title: "7 steps to loss",
-    category: "essays",
+    description:
+      "a poem about loss, in seven steps that don’t quite work.",
+    category: "poems",
     date: "July 30, 2024",
     body: [
       "i was holding on to you so so tightly",
@@ -248,7 +258,7 @@ export const posts: Post[] = [
       "forget the pain",
       "forget the pleasure",
       "but truly",
-      "its yearning",
+      "it’s yearning",
       "a forever yearning",
       "that may diminish",
       "may be shadowed",
@@ -257,16 +267,9 @@ export const posts: Post[] = [
       "it’ll always be there",
       "for you’ll always be there",
       "with me in soul",
-      "but corporally apart.",
+      "but corporeally apart.",
     ],
   },
 ];
 
-export const categories: Array<"all" | WritingCategory> = [
-  "all",
-  "essays",
-  "technical",
-  "research",
-  "health & policy",
-  "notes",
-];
+export const categories: Array<"all" | WritingCategory> = ["all", "essays", "poems", "research"];

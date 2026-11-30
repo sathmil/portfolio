@@ -9,12 +9,12 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "Sathmi Liyanage: computer science at Stanford, interested in systems and security, and how attacks, abuse, and failures affect real people.",
+          "Sathmi Liyanage: computer science at Stanford, studying when automated systems fail and who pays for it — from ML classifiers to AI feedback in education.",
       },
       { property: "og:title", content: "about — sathmi liyanage" },
       {
         property: "og:description",
-        content: "Computer science, security, and the people systems fail.",
+        content: "When automated systems fail, and who pays."
       },
     ],
   }),
@@ -24,14 +24,15 @@ export const Route = createFileRoute("/about")({
 const distinctions = [
   "World Shotokan Karate-do Association Championship — Gold Medalist, 2023",
   "USA Open — Gold Medalist, 2022",
-  "Scholastic Art & Writing Awards — 2× Silver Key",
+  "Junior USA Karate Team",
+  "Scholastic Art & Writing Awards — Silver Key, 2024",
   "Science Olympiad — State Champion",
-  "First-author publication — International Journal of Morphology",
+  "First-author publication — International Journal of Morphology, 2024",
 ];
 
 function AboutPage() {
   return (
-    <Page title="about" deck="Computer science, security, and the people systems fail.">
+    <Page title="about" deck="When automated systems fail, and who pays.">
       <div className="sm:flex sm:items-start sm:gap-10">
         <img
           src="/headshot.png"
@@ -43,8 +44,10 @@ function AboutPage() {
         />
         <div className="measure space-y-5 text-lg">
           <p>
-            I’m a Stanford CS sophomore working on systems and security. One question drives all of
-            it: when a system fails, who pays?
+            I’m a Stanford CS sophomore, and one question connects everything I work on: when an
+            automated system fails, who pays? Right now that means evaluation — testing whether ML
+            systems hold up under the conditions where their mistakes matter, and whether the
+            metrics we report would even show it if they didn’t.
           </p>
           <p>
             I started outside computer science. I measured craniofacial variation in Sri Lanka’s
@@ -62,7 +65,7 @@ function AboutPage() {
           </p>
           <p>
             When I have a target, I go tunnel-vision. That’s how I won gold at a world karate
-            championship. Outside research, I’m a CS 106A section leader, I write, and I’ve spent
+            championship. Outside research, I’m a CS106 section leader, I write, and I’ve spent
             years building WHO WE ARE, a storytelling initiative for underrepresented voices.
           </p>
         </div>

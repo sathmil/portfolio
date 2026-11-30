@@ -9,10 +9,10 @@ export const Route = createFileRoute("/writing/")({
       { title: "writing — sathmi liyanage" },
       {
         name: "description",
-        content: "Essays, technical notes, and research writing by Sathmi Liyanage.",
+        content: "Essays, poems, and research writing by Sathmi Liyanage.",
       },
       { property: "og:title", content: "writing — sathmi liyanage" },
-      { property: "og:description", content: "Essays, technical notes, and research writing." },
+      { property: "og:description", content: "Essays, poems, and research writing." },
     ],
   }),
   component: WritingPage,
@@ -23,7 +23,7 @@ function WritingPage() {
   const visible = filter === "all" ? posts : posts.filter((p) => p.category === filter);
 
   return (
-    <Page title="writing" deck="Essays, poems, and notes — mostly about people, places, and what they leave out.">
+    <Page title="writing" deck="Essays, poems, and research notes — mostly about people, places, and what they leave out.">
       <div className="mb-12 flex flex-wrap gap-x-5 gap-y-2 border-y py-3 font-sans text-[0.72rem] font-medium tracking-[0.16em] uppercase">
         {categories.map((category) => (
           <button

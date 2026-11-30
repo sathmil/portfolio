@@ -40,6 +40,27 @@ export function Somnivore() {
         </p>
       </Chapter>
 
+      <dl className="measure mb-20 grid grid-cols-2 gap-x-8 gap-y-6 border-y py-6 sm:grid-cols-4">
+        {[
+          { figure: "47", label: "recordings from 12 mice" },
+          { figure: "2.0M+", label: "epochs compared, auto vs. corrected" },
+          { figure: "93.7%", label: "overall agreement" },
+          { figure: "κ = 0.88", label: "Cohen's kappa" },
+        ].map((n) => (
+          <div key={n.label}>
+            <dt className="sr-only">{n.label}</dt>
+            <dd>
+              <span className="block text-2xl">{n.figure}</span>
+              <span className="meta mt-1 block lowercase">{n.label}</span>
+            </dd>
+          </div>
+        ))}
+        <p className="meta col-span-full lowercase">
+          doses: saline, 1, 2, 3, 4 and 5 ng apamin (6, 10, 11, 12, 6 and 2 recordings). mice were
+          reused across doses in a crossover design.
+        </p>
+      </dl>
+
       <DiagramFrame caption="analysis pipeline">
         <Flow
           steps={["EDF+ export", "custom parser", "score alignment", "error analysis", "LME model"]}

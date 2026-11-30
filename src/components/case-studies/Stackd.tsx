@@ -7,8 +7,8 @@ export function Stackd() {
     <article>
       <CaseStudyHeader
         title="stackd"
-        subtitle="a structured rating and discovery platform for health products."
-        meta="react · typescript · supabase · postgresql — 2026"
+        subtitle="an experiment in structured rating and discovery for health products."
+        meta="react · javascript · supabase · openai api — 2026"
         links={[
           { label: "visit site", href: "https://getstackd.app/" },
           { label: "github", href: "https://github.com/sathmil/stackd" },
@@ -29,7 +29,7 @@ export function Stackd() {
 
       <Chapter index="02" title="system">
         <p>
-          A React and TypeScript front end on Vite, with Supabase providing Postgres, auth,
+          A React and JavaScript front end on Vite, with Supabase providing Postgres, auth,
           row-level security, and edge functions. The catalog holds 432 product variants across 24
           brands, with search, filtering, ratings and reviews, and ranked lists a user can share.
         </p>

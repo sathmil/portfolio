@@ -64,7 +64,7 @@ export const researchAreas: ResearchArea[] = [
         affiliation: "University of Kelaniya · 2023 — 2025",
         body: [
           "First-author research examining craniofacial variation among Sri Lanka's Indigenous Vedda community. I built and analyzed an original set of craniofacial measurements and examined how variation is distributed across the population.",
-          "The work resulted in a first-author publication in the International Journal of Morphology. It shaped my interest in how well scientific datasets represent the populations they describe, and in the people research may overlook.",
+          "The work resulted in a first-author publication in the International Journal of Morphology (2024) and was presented at the annual meeting of the American Association of Biological Anthropologists (AABA). It shaped my interest in how well scientific datasets represent the populations they describe, and in the people research may overlook.",
         ],
         link: {
           label: "read the paper",

@@ -186,7 +186,7 @@ highly readable body copy
 
 Use a monospace font very sparingly for technical metadata such as:
 
-go · python · information retrieval
+python · edf+ · mixed-effects models
 
 or
 
@@ -375,8 +375,6 @@ Use restrained language and avoid inflating ownership.
 
 Order:
 
-Tried & Told
-
 Somnivore / sleep-scoring classifier validation
 
 Stackd
@@ -385,11 +383,11 @@ Each should appear as a simple text entry.
 
 Example visual structure:
 
-tried & told
+stackd
 
-Search engine for first-person beauty reviews.
+A structured rating and discovery platform for health products.
 
-go · python · information retrieval
+react · javascript · supabase
 
 2026
 
@@ -482,82 +480,6 @@ Include GitHub/live links when appropriate.
 The case studies should read more like short engineering papers than product marketing pages.
 
 Do not simply copy résumé bullets into larger font.
-
-13. Tried & Told /work/tried-and-told
-
-Title:
-
-tried & told
-
-Potential subtitle:
-
-finding useful first-person beauty reviews without reading fifty threads.
-
-Tried & Told is a vertical search engine for first-person makeup and skincare reviews.
-
-Technical work includes:
-
-Go
-
-Python
-
-information retrieval
-
-custom crawler
-
-disk-backed inverted index
-
-BM25 ranking
-
-positional phrase search
-
-delta/varint-compressed postings
-
-segment-based garbage collection
-
-HNSW approximate nearest-neighbor semantic retrieval
-
-Reciprocal Rank Fusion
-
-Bloom-filter duplicate detection
-
-SimHash near-duplicate detection
-
-crash-resumable crawling
-
-Go search API
-
-Scale/results:
-
-835 first-person reviews
-
-45 sites
-
-163 automated tests
-
-The case study should emphasize that this is not merely a UI around an existing search API.
-
-The search infrastructure itself was implemented.
-
-Potential architecture diagram:
-
-web → crawler → parsing/deduplication → index → BM25
-
-with semantic branch:
-
-documents → embeddings → HNSW
-
-then:
-
-BM25 + HNSW → reciprocal rank fusion → Go API → interface
-
-Make this diagram extremely minimal.
-
-Black lines.
-
-Serif or monospace labels.
-
-No colorful infrastructure icons.
 
 Use sparse screenshots of the search UI where useful.
 
@@ -667,7 +589,7 @@ Technical work includes:
 
 React
 
-TypeScript
+JavaScript
 
 Vite
 
@@ -973,7 +895,7 @@ now
 
 teaching
 
-CS106A @ Stanford
+CS106 @ Stanford
 
 researching
 
@@ -981,7 +903,7 @@ sleep + computational analysis @ Heller Lab
 
 building
 
-Tried & Told
+Stackd
 
 Potentially leave room for:
 
@@ -1024,8 +946,6 @@ Use clean routes:
 /
 
 /work
-
-/work/tried-and-told
 
 /work/somnivore
 
