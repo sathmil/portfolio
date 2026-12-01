@@ -51,11 +51,22 @@ function groupBlocks(body: string[]): Block[] {
   return blocks;
 }
 
+/** Site-relative links stay in the tab; external ones open a new tab. */
+function TextLink({ label, href }: { label: string; href: string }) {
+  return href.startsWith("/") ? (
+    <a className="link" href={href}>
+      {label}
+    </a>
+  ) : (
+    <a className="link" href={href} target="_blank" rel="noreferrer">
+      {label}
+    </a>
+  );
+}
+
 /** Renders **bold**, *italic* and [links](url); everything else is plain text. */
 function Inline({ text }: { text: string }) {
-  const parts = text
-    .split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))/g)
-    .filter(Boolean);
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*|\[[^\]]+\]\([^)]+\))/g).filter(Boolean);
   return (
     <>
       {parts.map((part, i) =>
@@ -66,15 +77,11 @@ function Inline({ text }: { text: string }) {
         ) : part.startsWith("*") && part.endsWith("*") && part.length > 2 ? (
           <em key={i}>{part.slice(1, -1)}</em>
         ) : part.startsWith("[") && part.endsWith(")") ? (
-          <a
+          <TextLink
             key={i}
-            className="link"
+            label={part.slice(1, part.indexOf("]("))}
             href={part.slice(part.indexOf("](") + 2, -1)}
-            target="_blank"
-            rel="noreferrer"
-          >
-            {part.slice(1, part.indexOf("]("))}
-          </a>
+          />
         ) : (
           part
         ),
