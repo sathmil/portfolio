@@ -133,13 +133,23 @@ function RootShell({ children }: { children: ReactNode }) {
   );
 }
 
+// Set to false to bring the full site back.
+const IN_PROGRESS = true;
+
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      {IN_PROGRESS ? (
+        <main className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
+          <p className="font-serif text-xl">this website is in progress.</p>
+          <p className="mt-2 font-serif text-xl italic text-muted-foreground">coming soon!</p>
+        </main>
+      ) : (
+        /* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */
+        <Outlet />
+      )}
     </QueryClientProvider>
   );
 }
